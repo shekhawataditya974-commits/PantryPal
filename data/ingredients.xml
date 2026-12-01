@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ingredients>
+  <!-- ==================== VEGETABLES ==================== -->
+  <ingredient id="onion" name="Onion" category="vegetables" emoji="🧅">
+    <substitute ref="spring-onion" />
+  </ingredient>
+  <ingredient id="tomato" name="Tomato" category="vegetables" emoji="🍅">
+    <substitute ref="tomato-puree" />
+  </ingredient>
+  <ingredient id="potato" name="Potato" category="vegetables" emoji="🥔" />
+  <ingredient id="garlic" name="Garlic" category="vegetables" emoji="🧄" />
+  <ingredient id="ginger" name="Ginger" category="vegetables" emoji="🫚" />
+  <ingredient id="green-chili" name="Green Chili" category="vegetables" emoji="🌶️">
+    <substitute ref="red-chili-powder" />
+  </ingredient>
+  <ingredient id="bell-pepper" name="Bell Pepper (Capsicum)" category="vegetables" emoji="🫑" />
+  <ingredient id="carrot" name="Carrot" category="vegetables" emoji="🥕" />
+  <ingredient id="spinach" name="Spinach (Palak)" category="vegetables" emoji="🥬" />
+  <ingredient id="cauliflower" name="Cauliflower" category="vegetables" emoji="🥦" />
+  <ingredient id="green-peas" name="Green Peas" category="vegetables" emoji="🫛" />
+  <ingredient id="cabbage" name="Cabbage" category="vegetables" emoji="🥬" />
+  <ingredient id="cucumber" name="Cucumber" category="vegetables" emoji="🥒" />
+  <ingredient id="mushroom" name="Mushroom" category="vegetables" emoji="🍄" />
+  <ingredient id="broccoli" name="Broccoli" category="vegetables" emoji="🥦" />
+  <ingredient id="sweet-corn" name="Sweet Corn" category="vegetables" emoji="🌽" />
+  <ingredient id="eggplant" name="Eggplant (Brinjal)" category="vegetables" emoji="🍆" />
+  <ingredient id="okra" name="Okra (Bhindi)" category="vegetables" emoji="🫛" />
+  <ingredient id="spring-onion" name="Spring Onion" category="vegetables" emoji="🧅">
+    <substitute ref="onion" />
+  </ingredient>
+  <ingredient id="coriander-leaves" name="Fresh Coriander (Cilantro)" category="vegetables" emoji="🌿">
+    <substitute ref="parsley" />
+  </ingredient>
+  <ingredient id="mint-leaves" name="Fresh Mint Leaves" category="vegetables" emoji="🌿" />
+  <ingredient id="curry-leaves" name="Curry Leaves" category="vegetables" emoji="🍃" />
+  <ingredient id="parsley" name="Parsley / Basil" category="vegetables" emoji="🌿">
+    <substitute ref="coriander-leaves" />
+  </ingredient>
+  <ingredient id="french-beans" name="French Beans" category="vegetables" emoji="🫛" />
+
+  <!-- ==================== DAIRY ==================== -->
+  <ingredient id="butter" name="Butter" category="dairy" emoji="🧈">
+    <substitute ref="ghee" />
+    <substitute ref="olive-oil" />
+  </ingredient>
+  <ingredient id="ghee" name="Ghee (Clarified Butter)" category="dairy" emoji="🫕">
+    <substitute ref="butter" />
+    <substitute ref="vegetable-oil" />
+  </ingredient>
+  <ingredient id="milk" name="Milk" category="dairy" emoji="🥛">
+    <substitute ref="coconut-milk" />
+  </ingredient>
+  <ingredient id="curd" name="Curd (Dahi)" category="dairy" emoji="🥣">
+    <substitute ref="yogurt" />
+  </ingredient>
+  <ingredient id="yogurt" name="Greek Yogurt" category="dairy" emoji="🥣">
+    <substitute ref="curd" />
+  </ingredient>
+  <ingredient id="paneer" name="Paneer (Cottage Cheese)" category="dairy" emoji="🧀">
+    <substitute ref="tofu" />
+  </ingredient>
+  <ingredient id="cream" name="Fresh Cream" category="dairy" emoji="🥛">
+    <substitute ref="milk" />
+    <substitute ref="cashew" />
+  </ingredient>
+  <ingredient id="cheddar-cheese" name="Cheddar / Mozzarella Cheese" category="dairy" emoji="🧀" />
+  <ingredient id="parmesan" name="Parmesan Cheese" category="dairy" emoji="🧀">
+    <substitute ref="cheddar-cheese" />
+  </ingredient>
+  <ingredient id="khoya" name="Khoya (Mawa)" category="dairy" emoji="🍮">
+    <substitute ref="milk-powder" />
+  </ingredient>
+  <ingredient id="milk-powder" name="Milk Powder" category="dairy" emoji="🥛">
+    <substitute ref="khoya" />
+  </ingredient>
+
+  <!-- ==================== GRAINS &amp; FLOURS ==================== -->
+  <ingredient id="basmati-rice" name="Basmati Rice" category="grains" emoji="🍚">
+    <substitute ref="rice" />
+  </ingredient>
+  <ingredient id="rice" name="Regular White Rice" category="grains" emoji="🍚">
+    <substitute ref="basmati-rice" />
+  </ingredient>
+  <ingredient id="wheat-flour" name="Whole Wheat Flour (Atta)" category="grains" emoji="🌾">
+    <substitute ref="all-purpose-flour" />
+  </ingredient>
+  <ingredient id="all-purpose-flour" name="All-Purpose Flour (Maida)" category="grains" emoji="🌾">
+    <substitute ref="wheat-flour" />
+  </ingredient>
+  <ingredient id="besan" name="Gram Flour (Besan)" category="grains" emoji="🌾" />
+  <ingredient id="semolina" name="Semolina (Sooji / Rava)" category="grains" emoji="🌾" />
+  <ingredient id="poha" name="Flattened Rice (Poha)" category="grains" emoji="🍚" />
+  <ingredient id="oats" name="Rolled Oats" category="grains" emoji="🥣" />
+  <ingredient id="bread" name="Bread Slices" category="grains" emoji="🍞" />
+  <ingredient id="pasta" name="Pasta (Penne / Spaghetti)" category="grains" emoji="🍝" />
+  <ingredient id="noodles" name="Hakka Noodles" category="grains" emoji="🍜">
+    <substitute ref="pasta" />
+  </ingredient>
+  <ingredient id="vermicelli" name="Vermicelli (Seviyan)" category="grains" emoji="🍜" />
+
+  <!-- ==================== PROTEINS ==================== -->
+  <ingredient id="chicken" name="Chicken Breast / Boneless" category="proteins" emoji="🍗" />
+  <ingredient id="eggs" name="Eggs" category="proteins" emoji="🥚" />
+  <ingredient id="toor-dal" name="Toor Dal (Split Pigeon Peas)" category="proteins" emoji="🫘">
+    <substitute ref="moong-dal" />
+  </ingredient>
+  <ingredient id="moong-dal" name="Moong Dal (Yellow Lentils)" category="proteins" emoji="🫘">
+    <substitute ref="toor-dal" />
+  </ingredient>
+  <ingredient id="chana-dal" name="Chana Dal (Split Chickpeas)" category="proteins" emoji="🫘" />
+  <ingredient id="chickpeas" name="Chickpeas (Kabuli Chana)" category="proteins" emoji="🫘" />
+  <ingredient id="rajma" name="Kidney Beans (Rajma)" category="proteins" emoji="🫘" />
+  <ingredient id="urad-dal" name="Black Lentils (Urad Dal)" category="proteins" emoji="🫘" />
+  <ingredient id="tofu" name="Tofu" category="proteins" emoji="🧈">
+    <substitute ref="paneer" />
+  </ingredient>
+  <ingredient id="prawns" name="Prawns / Shrimp" category="proteins" emoji="🍤" />
+
+  <!-- ==================== SPICES &amp; HERBS ==================== -->
+  <ingredient id="turmeric" name="Turmeric Powder (Haldi)" category="spices" emoji="🟡" />
+  <ingredient id="red-chili-powder" name="Red Chili Powder" category="spices" emoji="🌶️">
+    <substitute ref="green-chili" />
+  </ingredient>
+  <ingredient id="cumin-seeds" name="Cumin Seeds (Jeera)" category="spices" emoji="🌰">
+    <substitute ref="cumin-powder" />
+  </ingredient>
+  <ingredient id="cumin-powder" name="Cumin Powder" category="spices" emoji="🟤">
+    <substitute ref="cumin-seeds" />
+  </ingredient>
+  <ingredient id="coriander-powder" name="Coriander Powder (Dhania)" category="spices" emoji="🟤" />
+  <ingredient id="garam-masala" name="Garam Masala" category="spices" emoji="🧂" />
+  <ingredient id="mustard-seeds" name="Mustard Seeds (Rai)" category="spices" emoji="⚫" />
+  <ingredient id="black-pepper" name="Black Pepper" category="spices" emoji="⚫" />
+  <ingredient id="cardamom" name="Green Cardamom (Elaichi)" category="spices" emoji="🌿" />
+  <ingredient id="cinnamon" name="Cinnamon Stick (Dalchini)" category="spices" emoji="🪵" />
+  <ingredient id="bay-leaf" name="Bay Leaf (Tej Patta)" category="spices" emoji="🍃" />
+  <ingredient id="chaat-masala" name="Chaat Masala" category="spices" emoji="🧂" />
+  <ingredient id="pav-bhaji-masala" name="Pav Bhaji Masala" category="spices" emoji="🧂">
+    <substitute ref="garam-masala" />
+  </ingredient>
+  <ingredient id="sambar-powder" name="Sambar Powder" category="spices" emoji="🧂" />
+  <ingredient id="oregano" name="Dried Oregano / Italian Herbs" category="spices" emoji="🌿" />
+  <ingredient id="kasuri-methi" name="Kasuri Methi (Dried Fenugreek)" category="spices" emoji="🌿" />
+  <ingredient id="asafoetida" name="Asafoetida (Hing)" category="spices" emoji="🧂" />
+  <ingredient id="saffron" name="Saffron Strands (Kesar)" category="spices" emoji="🧡" />
+
+  <!-- ==================== PANTRY STAPLES ==================== -->
+  <ingredient id="salt" name="Salt" category="pantry" emoji="🧂" staple="true" />
+  <ingredient id="water" name="Water" category="pantry" emoji="💧" staple="true" />
+  <ingredient id="vegetable-oil" name="Vegetable / Cooking Oil" category="pantry" emoji="🫗">
+    <substitute ref="olive-oil" />
+    <substitute ref="ghee" />
+  </ingredient>
+  <ingredient id="olive-oil" name="Olive Oil" category="pantry" emoji="🫒">
+    <substitute ref="vegetable-oil" />
+    <substitute ref="butter" />
+  </ingredient>
+  <ingredient id="sugar" name="Sugar" category="pantry" emoji="🍬">
+    <substitute ref="jaggery" />
+    <substitute ref="honey" />
+  </ingredient>
+  <ingredient id="jaggery" name="Jaggery (Gud)" category="pantry" emoji="🍯">
+    <substitute ref="sugar" />
+    <substitute ref="honey" />
+  </ingredient>
+  <ingredient id="honey" name="Honey" category="pantry" emoji="🍯">
+    <substitute ref="sugar" />
+    <substitute ref="jaggery" />
+  </ingredient>
+  <ingredient id="soy-sauce" name="Soy Sauce" category="pantry" emoji="🍾" />
+  <ingredient id="vinegar" name="White / Apple Cider Vinegar" category="pantry" emoji="🍾">
+    <substitute ref="lemon" />
+  </ingredient>
+  <ingredient id="tomato-puree" name="Tomato Puree / Passata" category="pantry" emoji="🍅">
+    <substitute ref="tomato" />
+  </ingredient>
+  <ingredient id="tomato-ketchup" name="Tomato Ketchup" category="pantry" emoji="🍅" />
+  <ingredient id="coconut-milk" name="Coconut Milk" category="pantry" emoji="🥥">
+    <substitute ref="milk" />
+    <substitute ref="cream" />
+  </ingredient>
+  <ingredient id="peanut" name="Peanuts" category="pantry" emoji="🥜" />
+  <ingredient id="cashew" name="Cashew Nuts (Kaju)" category="pantry" emoji="🥜">
+    <substitute ref="cream" />
+  </ingredient>
+  <ingredient id="almonds" name="Almonds (Badam)" category="pantry" emoji="🌰" />
+  <ingredient id="raisins" name="Raisins (Kishmish)" category="pantry" emoji="🍇" />
+  <ingredient id="baking-powder" name="Baking Powder" category="pantry" emoji="🥄" />
+  <ingredient id="tamarind" name="Tamarind Paste (Imli)" category="pantry" emoji="🟤">
+    <substitute ref="lemon" />
+  </ingredient>
+  <ingredient id="tea-leaves" name="Black Tea Leaves (Chai Patti)" category="pantry" emoji="🫖" />
+
+  <!-- ==================== FRUITS ==================== -->
+  <ingredient id="lemon" name="Lemon" category="fruits" emoji="🍋">
+    <substitute ref="vinegar" />
+  </ingredient>
+  <ingredient id="banana" name="Banana" category="fruits" emoji="🍌" />
+  <ingredient id="mango" name="Mango" category="fruits" emoji="🥭" />
+  <ingredient id="apple" name="Apple" category="fruits" emoji="🍎" />
+  <ingredient id="coconut" name="Fresh / Grated Coconut" category="fruits" emoji="🥥" />
+  <ingredient id="pomegranate" name="Pomegranate Seeds" category="fruits" emoji="🔴" />
+
+  <!-- ==================== NEW INGREDIENTS (v2) ==================== -->
+  <ingredient id="rice-flour" name="Rice Flour" category="grains" emoji="🌾">
+    <substitute ref="cornflour" />
+  </ingredient>
+  <ingredient id="cornflour" name="Corn Flour (Cornstarch)" category="grains" emoji="🌽">
+    <substitute ref="rice-flour" />
+  </ingredient>
+  <ingredient id="tortilla" name="Tortilla / Wrap" category="grains" emoji="🫓">
+    <substitute ref="bread" />
+  </ingredient>
+  <ingredient id="mozzarella" name="Mozzarella Cheese" category="dairy" emoji="🧀">
+    <substitute ref="cheddar-cheese" />
+  </ingredient>
+  <ingredient id="masoor-dal" name="Masoor Dal (Red Lentils)" category="proteins" emoji="🫘">
+    <substitute ref="moong-dal" />
+  </ingredient>
+  <ingredient id="fish" name="Fish (Firm White Fish)" category="proteins" emoji="🐟">
+    <substitute ref="prawns" />
+  </ingredient>
+  <ingredient id="cloves" name="Cloves (Laung)" category="spices" emoji="🌿">
+    <substitute ref="cinnamon" />
+  </ingredient>
+  <ingredient id="ajwain" name="Carom Seeds (Ajwain)" category="spices" emoji="🌿">
+    <substitute ref="cumin-seeds" />
+  </ingredient>
+  <ingredient id="chili-flakes" name="Chili Flakes" category="spices" emoji="🌶️">
+    <substitute ref="red-chili-powder" />
+  </ingredient>
+  <ingredient id="tahini" name="Tahini (Sesame Paste)" category="pantry" emoji="🫙">
+    <substitute ref="peanut-butter" />
+  </ingredient>
+  <ingredient id="peanut-butter" name="Peanut Butter" category="pantry" emoji="🥜">
+    <substitute ref="tahini" />
+  </ingredient>
+  <ingredient id="cocoa-powder" name="Cocoa Powder" category="pantry" emoji="🍫" />
+  <ingredient id="vanilla-essence" name="Vanilla Essence" category="pantry" emoji="🍦" />
+</ingredients>

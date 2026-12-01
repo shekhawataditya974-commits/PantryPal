@@ -1,0 +1,2818 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recipes>
+  <!-- 1. Paneer Butter Masala -->
+  <recipe id="paneer-butter-masala">
+    <name>Paneer Butter Masala</name>
+    <emoji>🍛</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>4</baseServings>
+    <calories>420</calories>
+    <tags>north-indian,creamy,restaurant-style,rich</tags>
+    <description>Soft paneer cubes simmered in a velvety, spiced tomato-cashew gravy finished with butter and kasuri methi.</description>
+    <ingredients>
+      <ingredient ref="paneer" amount="250" unit="g" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="butter" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="cashew" amount="15" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="cream" amount="60" unit="ml" optional="true" />
+      <ingredient ref="red-chili-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="kasuri-methi" amount="1" unit="tbsp" optional="true" />
+      <ingredient ref="sugar" amount="1" unit="tsp" optional="true" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="200" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Melt 1 tbsp butter in a pan over medium heat. Add roughly chopped onions, ginger, garlic, and cashews. Saute until onions turn translucent.</step>
+      <step order="2" timer="6">Add chopped tomatoes and a pinch of salt. Cover and cook for 6 minutes until tomatoes are soft and mushy.</step>
+      <step order="3">Let the mixture cool slightly, then blend with a splash of water into a silky-smooth puree.</step>
+      <step order="4" timer="5">Heat the remaining butter in the same pan. Add red chili powder, pour in the puree, and simmer for 5 minutes until glossy.</step>
+      <step order="5" timer="4">Add 200 ml water, garam masala, sugar, and paneer cubes. Simmer gently for 4 minutes.</step>
+      <step order="6">Crush kasuri methi between your palms, stir in with fresh cream, and serve hot with naan or jeera rice.</step>
+    </steps>
+    <tips>Soak paneer cubes in warm salted water for 10 minutes before adding so they stay pillowy soft.</tips>
+    <nutrition protein="16" carbs="18" fat="32" />
+  </recipe>
+
+  <!-- 2. Dal Tadka -->
+  <recipe id="dal-tadka">
+    <name>Dhaba Style Dal Tadka</name>
+    <emoji>🍲</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>20</cookTime>
+    <baseServings>4</baseServings>
+    <calories>240</calories>
+    <tags>north-indian,comfort-food,protein-rich,everyday</tags>
+    <description>Comforting yellow lentils pressure-cooked with turmeric and crowned with a sizzling ghee, cumin, and garlic tempering.</description>
+    <ingredients>
+      <ingredient ref="toor-dal" amount="200" unit="g" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="5" unit="cloves" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="ghee" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="asafoetida" amount="0.25" unit="tsp" optional="true" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="600" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="12">Rinse toor dal thoroughly. Pressure cook with 600 ml water, turmeric, and salt for 3 whistles (about 12 minutes).</step>
+      <step order="2">Mash the cooked dal lightly with a ladle until creamy yet slightly textured.</step>
+      <step order="3">Heat ghee in a small tadka pan. Add cumin seeds and asafoetida; let them crackle.</step>
+      <step order="4" timer="3">Add minced garlic, ginger, and slit green chilies. Saute until garlic turns golden brown.</step>
+      <step order="5" timer="4">Stir in finely chopped onions and tomatoes; cook for 4 minutes until soft, then add red chili powder.</step>
+      <step order="6">Pour the sizzling tadka over the warm dal, garnish with fresh coriander, and serve with steamed rice.</step>
+    </steps>
+    <tips>Adding a squeeze of lemon juice right before serving brightens the earthy lentil flavor.</tips>
+    <nutrition protein="12" carbs="32" fat="8" />
+  </recipe>
+
+  <!-- 3. Palak Paneer -->
+  <recipe id="palak-paneer">
+    <name>Palak Paneer</name>
+    <emoji>🥬</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>20</cookTime>
+    <baseServings>3</baseServings>
+    <calories>310</calories>
+    <tags>north-indian,iron-rich,healthy,greens</tags>
+    <description>Vibrant emerald spinach puree spiced with garlic, cumin, and garam masala, folded with tender paneer cubes.</description>
+    <ingredients>
+      <ingredient ref="spinach" amount="300" unit="g" optional="false" />
+      <ingredient ref="paneer" amount="200" unit="g" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="ghee" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="cream" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="150" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="3">Blanch washed spinach leaves in boiling water for 2 to 3 minutes, then immediately plunge into ice water to lock in the bright green color.</step>
+      <step order="2">Blend the blanched spinach with green chili and ginger into a smooth puree.</step>
+      <step order="3" timer="4">Heat ghee in a pan, crackle cumin seeds, and saute chopped garlic and onions until golden.</step>
+      <step order="4" timer="3">Add chopped tomato and cook until soft. Stir in garam masala and salt.</step>
+      <step order="5" timer="5">Pour in the spinach puree and 150 ml water. Simmer gently for 5 minutes.</step>
+      <step order="6">Fold in paneer cubes and optional cream. Warm through for 2 minutes and serve with rotis.</step>
+    </steps>
+    <tips>Never overcook the spinach puree after blending, or it will lose its vibrant green hue.</tips>
+    <nutrition protein="15" carbs="12" fat="22" />
+  </recipe>
+
+  <!-- 4. Butter Chicken -->
+  <recipe id="butter-chicken">
+    <name>Classic Butter Chicken</name>
+    <emoji>🍗</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>non-veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>20</prepTime>
+    <cookTime>30</cookTime>
+    <baseServings>4</baseServings>
+    <calories>490</calories>
+    <tags>north-indian,murgh-makhani,creamy,crowd-pleaser</tags>
+    <description>Charred yogurt-marinated chicken pieces bathed in a rich, smoky tomato-butter makhani sauce.</description>
+    <ingredients>
+      <ingredient ref="chicken" amount="500" unit="g" optional="false" />
+      <ingredient ref="curd" amount="100" unit="g" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="5" unit="pcs" optional="false" />
+      <ingredient ref="butter" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="cream" amount="60" unit="ml" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1.5" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="6" unit="cloves" optional="false" />
+      <ingredient ref="red-chili-powder" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="kasuri-methi" amount="1" unit="tbsp" optional="true" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="false" />
+      <ingredient ref="salt" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="150" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Marinate chicken with curd, lemon juice, half the ginger-garlic paste, half the chili powder, and salt for at least 15 minutes.</step>
+      <step order="2" timer="8">Pan-sear the marinated chicken in 1 tbsp butter over high heat for 8 minutes until lightly charred. Set aside.</step>
+      <step order="3" timer="10">In the same pan, cook chopped tomatoes, remaining ginger-garlic, and 150 ml water for 10 minutes until soft. Blend smooth.</step>
+      <step order="4" timer="6">Melt remaining butter, pour in the tomato puree, add chili powder and garam masala, and simmer for 6 minutes.</step>
+      <step order="5" timer="5">Add seared chicken pieces and simmer for 5 minutes until cooked through and tender.</step>
+      <step order="6">Swirl in fresh cream and crushed kasuri methi. Serve hot with garlic naan.</step>
+    </steps>
+    <tips>Kashmiri red chili powder gives that signature restaurant-red color without overwhelming heat.</tips>
+    <nutrition protein="34" carbs="14" fat="33" />
+  </recipe>
+
+  <!-- 5. Chana Masala -->
+  <recipe id="chana-masala">
+    <name>Punjabi Chana Masala</name>
+    <emoji>🫘</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>4</baseServings>
+    <calories>290</calories>
+    <tags>north-indian,high-protein,vegan,tangy</tags>
+    <description>Hearty chickpeas simmered in a robust, tangy onion-tomato masala infused with roasted cumin and coriander.</description>
+    <ingredients>
+      <ingredient ref="chickpeas" amount="400" unit="g" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="coriander-powder" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="false" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="250" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="5">Heat oil in a heavy pan. Add cumin seeds; once they sizzle, add finely chopped onions and saute for 5 minutes until golden.</step>
+      <step order="2" timer="2">Add grated ginger and minced garlic, cooking for 2 minutes until fragrant.</step>
+      <step order="3" timer="6">Add chopped tomatoes, turmeric, coriander powder, red chili powder, and salt. Cook for 6 minutes until oil separates.</step>
+      <step order="4" timer="10">Stir in boiled chickpeas and 250 ml water. Simmer for 10 minutes, mashing a few chickpeas to thicken the gravy.</step>
+      <step order="5">Finish with garam masala, fresh lemon juice, and chopped coriander leaves.</step>
+    </steps>
+    <tips>Mashing a tablespoon of chickpeas against the side of the pot naturally thickens the curry.</tips>
+    <nutrition protein="14" carbs="42" fat="8" />
+  </recipe>
+
+  <!-- 6. Rajma Chawal -->
+  <recipe id="rajma-chawal">
+    <name>Home-Style Rajma Masala</name>
+    <emoji>🍚</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>30</cookTime>
+    <baseServings>4</baseServings>
+    <calories>320</calories>
+    <tags>north-indian,comfort-food,protein,sunday-special</tags>
+    <description>Slow-simmered red kidney beans in a spiced, velvety onion-tomato gravy meant to be spooned over steaming basmati rice.</description>
+    <ingredients>
+      <ingredient ref="rajma" amount="250" unit="g" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="5" unit="cloves" optional="false" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="bay-leaf" amount="1" unit="pcs" optional="true" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="coriander-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="500" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="18">Pressure cook soaked rajma with 500 ml water, bay leaf, and half the salt for 18 minutes until creamy and tender.</step>
+      <step order="2" timer="6">In a separate kadai, heat oil, add cumin seeds, and saute finely chopped onions for 6 minutes until browned.</step>
+      <step order="3" timer="6">Add ginger-garlic paste, tomato puree, turmeric, chili powder, and coriander powder. Cook for 6 minutes.</step>
+      <step order="4" timer="8">Transfer the cooked rajma along with its cooking liquid into the masala. Simmer uncovered for 8 minutes.</step>
+      <step order="5">Sprinkle garam masala, mash a few beans for body, and serve piping hot over basmati rice.</step>
+    </steps>
+    <tips>Always soak dried rajma overnight for even cooking and better digestibility.</tips>
+    <nutrition protein="15" carbs="48" fat="7" />
+  </recipe>
+
+  <!-- 7. Kanda Poha -->
+  <recipe id="kanda-poha">
+    <name>Maharashtrian Kanda Poha</name>
+    <emoji>🥣</emoji>
+    <cuisine>Indian</cuisine>
+    <category>breakfast</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>10</cookTime>
+    <baseServings>2</baseServings>
+    <calories>250</calories>
+    <tags>quick,under-15-min,street-food,breakfast,light</tags>
+    <description>Fluffy flattened rice tossed with caramelized onions, crunchy peanuts, curry leaves, turmeric, and a bright squeeze of lemon.</description>
+    <ingredients>
+      <ingredient ref="poha" amount="150" unit="g" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="peanut" amount="30" unit="g" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="curry-leaves" amount="8" unit="pcs" optional="true" />
+      <ingredient ref="mustard-seeds" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="false" />
+      <ingredient ref="sugar" amount="0.5" unit="tsp" optional="true" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="100" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Rinse poha in a colander under running water for 10 seconds, drain completely, and let it soften for 5 minutes.</step>
+      <step order="2" timer="2">Heat oil in a pan and fry peanuts for 2 minutes until crisp. Remove and set aside.</step>
+      <step order="3" timer="3">In the same oil, crackle mustard seeds, add curry leaves, slit green chilies, and sliced onions. Saute 3 minutes.</step>
+      <step order="4" timer="3">Add turmeric, salt, and sugar. Toss in the softened poha gently and steam covered for 3 minutes on low heat.</step>
+      <step order="5">Top with crispy peanuts, fresh coriander, and lemon juice. Serve warm.</step>
+    </steps>
+    <tips>Use thick poha (jada poha) so the flakes stay separate and never turn mushy.</tips>
+    <nutrition protein="6" carbs="42" fat="7" />
+  </recipe>
+
+  <!-- 8. Rava Upma -->
+  <recipe id="rava-upma">
+    <name>South Indian Rava Upma</name>
+    <emoji>🥣</emoji>
+    <cuisine>Indian</cuisine>
+    <category>breakfast</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>10</cookTime>
+    <baseServings>2</baseServings>
+    <calories>270</calories>
+    <tags>south-indian,under-15-min,quick,savory</tags>
+    <description>Aromatic roasted semolina cooked with mustard seeds, curry leaves, veggies, and a touch of ghee.</description>
+    <ingredients>
+      <ingredient ref="semolina" amount="150" unit="g" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="carrot" amount="0.5" unit="pcs" optional="true" />
+      <ingredient ref="green-peas" amount="40" unit="g" optional="true" />
+      <ingredient ref="green-chili" note="finely chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="0.5" unit="inch" optional="false" />
+      <ingredient ref="mustard-seeds" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="curry-leaves" amount="8" unit="pcs" optional="false" />
+      <ingredient ref="ghee" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="cashew" amount="8" unit="pcs" optional="true" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="400" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="3">Dry-roast semolina in a pan for 3 minutes until fragrant (do not brown). Transfer to a plate.</step>
+      <step order="2" timer="3">Heat ghee in the pan. Fry cashews if using, then crackle mustard seeds and curry leaves. Add onions, ginger, chili, carrot, and peas; saute 3 minutes.</step>
+      <step order="3" timer="2">Pour in 400 ml water and salt; bring to a rolling boil.</step>
+      <step order="4" timer="3">Lower heat and slowly pour roasted semolina while stirring continuously to avoid lumps. Cover and cook 2 minutes.</step>
+      <step order="5">Fluff with a fork and serve hot with coconut chutney.</step>
+    </steps>
+    <tips>Roasting the rava well beforehand is the secret to non-sticky, fluffy upma.</tips>
+    <nutrition protein="7" carbs="44" fat="8" />
+  </recipe>
+
+  <!-- 9. Vegetable Sambar -->
+  <recipe id="vegetable-sambar">
+    <name>Traditional Vegetable Sambar</name>
+    <emoji>🍲</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>4</baseServings>
+    <calories>210</calories>
+    <tags>south-indian,tangy,wholesome,comfort-food</tags>
+    <description>Tangy tamarind and lentil stew loaded with vegetables, aromatic sambar powder, and a mustard-curry leaf tempering.</description>
+    <ingredients>
+      <ingredient ref="toor-dal" amount="150" unit="g" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="carrot" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="eggplant" amount="1" unit="pcs" optional="true" />
+      <ingredient ref="tamarind" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="sambar-powder" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="mustard-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="curry-leaves" amount="10" unit="pcs" optional="false" />
+      <ingredient ref="asafoetida" amount="0.25" unit="tsp" optional="true" />
+      <ingredient ref="vegetable-oil" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="650" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="12">Pressure cook toor dal with turmeric and 400 ml water for 12 minutes until soft. Mash smooth.</step>
+      <step order="2" timer="8">In a pot, boil diced carrot, eggplant, onion, and tomato in 250 ml water with tamarind paste and salt for 8 minutes.</step>
+      <step order="3" timer="5">Add mashed dal and sambar powder to the simmering vegetables. Boil gently for 5 minutes.</step>
+      <step order="4">Heat oil in a small pan, crackle mustard seeds, curry leaves, and asafoetida. Pour over the sambar.</step>
+      <step order="5">Serve steaming hot with idli, dosa, or plain rice.</step>
+    </steps>
+    <tips>A pinch of jaggery balances the tanginess of tamarind beautifully.</tips>
+    <nutrition protein="10" carbs="34" fat="4" />
+  </recipe>
+
+  <!-- 10. South Indian Curd Rice -->
+  <recipe id="curd-rice">
+    <name>Tempered Curd Rice (Thayir Sadam)</name>
+    <emoji>🍚</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>jain-friendly</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>5</cookTime>
+    <baseServings>2</baseServings>
+    <calories>260</calories>
+    <tags>south-indian,cooling,under-15-min,jain-friendly,probiotic</tags>
+    <description>Creamy, cooling yogurt rice finished with a crunchy tempering of mustard seeds, curry leaves, ginger, and pomegranate.</description>
+    <ingredients>
+      <ingredient ref="rice" amount="250" unit="g" optional="false" />
+      <ingredient ref="curd" amount="200" unit="g" optional="false" />
+      <ingredient ref="milk" amount="60" unit="ml" optional="true" />
+      <ingredient ref="mustard-seeds" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="curry-leaves" amount="8" unit="pcs" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="0.5" unit="inch" optional="true" />
+      <ingredient ref="ghee" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="pomegranate" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Mash warm cooked rice lightly with a spoon and let it cool to room temperature.</step>
+      <step order="2">Fold in fresh curd, milk (keeps it creamy and prevents souring), and salt until smooth.</step>
+      <step order="3" timer="2">Heat ghee in a small pan; crackle mustard seeds, curry leaves, chopped green chili, and grated ginger for 2 minutes.</step>
+      <step order="4">Pour the tempering over the curd rice, garnish with pomegranate seeds, and serve chilled or at room temp.</step>
+    </steps>
+    <tips>Adding a splash of milk keeps curd rice silky even if packed for lunch several hours later.</tips>
+    <nutrition protein="8" carbs="42" fat="7" />
+  </recipe>
+
+  <!-- 11. Pav Bhaji -->
+  <recipe id="pav-bhaji">
+    <name>Mumbai Street-Style Pav Bhaji</name>
+    <emoji>🍞</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>4</baseServings>
+    <calories>410</calories>
+    <tags>street-food,mumbai,buttery,crowd-pleaser</tags>
+    <description>Spiced, buttery mashed vegetable medley cooked on a griddle and served with toasted, butter-drenched bread rolls.</description>
+    <ingredients>
+      <ingredient ref="potato" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="cauliflower" amount="150" unit="g" optional="false" />
+      <ingredient ref="green-peas" amount="80" unit="g" optional="false" />
+      <ingredient ref="bell-pepper" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="5" unit="cloves" optional="false" />
+      <ingredient ref="butter" amount="4" unit="tbsp" optional="false" />
+      <ingredient ref="pav-bhaji-masala" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="lemon" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="bread" amount="8" unit="pcs" optional="false" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="200" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="10">Boil chopped potatoes, cauliflower, and green peas in water with a pinch of salt for 10 minutes until very soft. Mash coarsely.</step>
+      <step order="2" timer="5">Heat 2 tbsp butter in a wide pan. Saute finely chopped onions and bell pepper for 5 minutes.</step>
+      <step order="3" timer="5">Add minced garlic, chopped tomatoes, red chili powder, pav bhaji masala, and salt. Cook 5 minutes until mushy.</step>
+      <step order="4" timer="5">Add the mashed vegetables and 150 ml water. Mash everything together vigorously for 5 minutes until smooth and thick.</step>
+      <step order="5">Toast bread slices or pav in the remaining butter on a skillet. Serve hot bhaji topped with butter, raw onion, and lemon.</step>
+    </steps>
+    <tips>Using a flat potato masher directly in the wide pan gives authentic Mumbai street-cart texture.</tips>
+    <nutrition protein="10" carbs="54" fat="17" />
+  </recipe>
+
+  <!-- 12. Besan Chilla -->
+  <recipe id="besan-chilla">
+    <name>Savory Besan Chilla</name>
+    <emoji>🥞</emoji>
+    <cuisine>Indian</cuisine>
+    <category>breakfast</category>
+    <diet>jain-friendly</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>7</cookTime>
+    <baseServings>2</baseServings>
+    <calories>220</calories>
+    <tags>under-15-min,high-protein,gluten-free,jain-friendly,quick</tags>
+    <description>Crisp, golden gram-flour savory crepes studded with tomatoes, bell pepper, and fresh coriander.</description>
+    <ingredients>
+      <ingredient ref="besan" amount="120" unit="g" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="bell-pepper" amount="0.5" unit="pcs" optional="true" />
+      <ingredient ref="green-chili" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="turmeric" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="cumin-seeds" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="asafoetida" amount="0.25" unit="tsp" optional="true" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="vegetable-oil" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="180" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Whisk besan, turmeric, cumin seeds, asafoetida, salt, and 180 ml water into a smooth, pourable batter.</step>
+      <step order="2">Fold in finely diced tomato, bell pepper, green chili, and fresh coriander.</step>
+      <step order="3" timer="3">Heat a non-stick skillet, grease lightly, pour a ladle of batter, and spread in a thin circle. Cook 3 minutes until edges crisp.</step>
+      <step order="4" timer="2">Flip and cook the other side for 2 minutes until golden spots appear. Serve hot with curd or ketchup.</step>
+    </steps>
+    <tips>Let the batter rest for 5 minutes if you have time—it makes the chillas extra tender.</tips>
+    <nutrition protein="11" carbs="28" fat="7" />
+  </recipe>
+
+  <!-- 13. Masala Egg Bhurji -->
+  <recipe id="egg-bhurji">
+    <name>Mumbai Masala Egg Bhurji</name>
+    <emoji>🍳</emoji>
+    <cuisine>Indian</cuisine>
+    <category>breakfast</category>
+    <diet>non-veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>4</prepTime>
+    <cookTime>8</cookTime>
+    <baseServings>2</baseServings>
+    <calories>280</calories>
+    <tags>under-15-min,street-food,high-protein,quick</tags>
+    <description>Spiced Indian-style scrambled eggs tossed with sizzling onions, tomatoes, green chilies, and fresh coriander.</description>
+    <ingredients>
+      <ingredient ref="eggs" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="butter" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="0.5" unit="tsp" optional="true" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="0.5" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="3">Melt butter in a skillet. Add finely chopped onions and green chili; saute for 3 minutes until translucent.</step>
+      <step order="2" timer="2">Add chopped tomato, turmeric, red chili powder, and salt. Cook for 2 minutes until tomatoes soften.</step>
+      <step order="3" timer="3">Crack in the eggs directly and scramble continuously over medium-low heat for 3 minutes until soft and fluffy.</step>
+      <step order="4">Sprinkle garam masala and coriander leaves. Serve immediately with toasted bread.</step>
+    </steps>
+    <tips>Take the pan off the heat just before the eggs look fully dry—residual heat finishes them perfectly.</tips>
+    <nutrition protein="16" carbs="7" fat="20" />
+  </recipe>
+
+  <!-- 14. Gulab Jamun -->
+  <recipe id="gulab-jamun">
+    <name>Warm Cardamom Gulab Jamun</name>
+    <emoji>🍮</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dessert</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>6</baseServings>
+    <calories>340</calories>
+    <tags>sweet,festive,indian-dessert,classic</tags>
+    <description>Melt-in-the-mouth golden milk-solid dumplings soaked in fragrant cardamom and saffron sugar syrup.</description>
+    <ingredients>
+      <ingredient ref="khoya" amount="200" unit="g" optional="false" />
+      <ingredient ref="all-purpose-flour" amount="40" unit="g" optional="false" />
+      <ingredient ref="baking-powder" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="milk" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="sugar" amount="250" unit="g" optional="false" />
+      <ingredient ref="cardamom" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="saffron" amount="1" unit="pinch" optional="true" />
+      <ingredient ref="ghee" amount="200" unit="ml" optional="false" />
+      <ingredient ref="water" amount="250" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="8">Boil sugar, 250 ml water, crushed cardamom pods, and saffron for 8 minutes until slightly sticky (no string consistency needed). Keep warm.</step>
+      <step order="2">Knead crumbled khoya, flour, baking powder, and milk gently into a smooth, crack-free dough.</step>
+      <step order="3">Roll into 12 smooth, marble-sized balls without any surface cracks.</step>
+      <step order="4" timer="8">Heat ghee on low-medium flame. Fry the balls slowly for 8 minutes, swirling gently, until deep golden brown.</step>
+      <step order="5" timer="15">Drain and drop directly into the warm sugar syrup. Let them soak for at least 15 minutes before serving.</step>
+    </steps>
+    <tips>Always fry on low heat so the centers cook through evenly without burning the outside.</tips>
+    <nutrition protein="5" carbs="52" fat="13" />
+  </recipe>
+
+  <!-- 15. Mango Lassi -->
+  <recipe id="mango-lassi">
+    <name>Creamy Mango Lassi</name>
+    <emoji>🥭</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dessert</category>
+    <diet>jain-friendly</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>0</cookTime>
+    <baseServings>2</baseServings>
+    <calories>210</calories>
+    <tags>under-15-min,no-cook,summer,refreshing,jain-friendly</tags>
+    <description>Chilled, velvety sweet mango and yogurt smoothie scented with green cardamom.</description>
+    <ingredients>
+      <ingredient ref="mango" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="curd" amount="250" unit="g" optional="false" />
+      <ingredient ref="milk" amount="80" unit="ml" optional="true" />
+      <ingredient ref="sugar" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="cardamom" amount="2" unit="pcs" optional="true" />
+      <ingredient ref="almonds" amount="6" unit="pcs" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Peel and cube ripe sweet mangoes.</step>
+      <step order="2" timer="1">Blend mango cubes, chilled curd, milk, sugar, and crushed cardamom seeds for 1 minute until frothy and smooth.</step>
+      <step order="3">Pour into chilled glasses, top with slivered almonds, and serve immediately.</step>
+    </steps>
+    <tips>If your mangoes are naturally very sweet, you can skip the sugar entirely or swap for honey.</tips>
+    <nutrition protein="7" carbs="34" fat="5" />
+  </recipe>
+
+  <!-- 16. Suji Halwa -->
+  <recipe id="suji-halwa">
+    <name>Ghee-Roasted Suji Halwa</name>
+    <emoji>🍮</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dessert</category>
+    <diet>jain-friendly</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>12</cookTime>
+    <baseServings>4</baseServings>
+    <calories>310</calories>
+    <tags>sweet,festive,prasad,jain-friendly,comfort-food</tags>
+    <description>Warm, aromatic semolina pudding slow-roasted in pure ghee and studded with cashews, raisins, and cardamom.</description>
+    <ingredients>
+      <ingredient ref="semolina" amount="120" unit="g" optional="false" />
+      <ingredient ref="ghee" amount="60" unit="g" optional="false" />
+      <ingredient ref="sugar" amount="100" unit="g" optional="false" />
+      <ingredient ref="cardamom" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="cashew" amount="10" unit="pcs" optional="true" />
+      <ingredient ref="raisins" amount="15" unit="g" optional="true" />
+      <ingredient ref="saffron" amount="1" unit="pinch" optional="true" />
+      <ingredient ref="water" amount="360" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="5">Heat ghee in a heavy pan. Fry cashews and raisins briefly, remove, then roast semolina on low heat for 5 minutes until golden and nutty.</step>
+      <step order="2">Meanwhile, bring 360 ml water and saffron to a boil in a small saucepan.</step>
+      <step order="3" timer="3">Carefully pour the hot water into the roasted semolina (it will sputter), stirring continuously for 3 minutes until absorbed.</step>
+      <step order="4" timer="3">Stir in sugar and crushed cardamom. Cook for 3 minutes until glossy and ghee starts separating from the sides.</step>
+      <step order="5">Garnish with fried cashews and raisins and serve warm.</step>
+    </steps>
+    <tips>A 1:3 ratio of semolina to water yields soft, melt-in-the-mouth halwa.</tips>
+    <nutrition protein="4" carbs="44" fat="14" />
+  </recipe>
+
+  <!-- 17. Spaghetti Aglio e Olio -->
+  <recipe id="aglio-e-olio">
+    <name>Spaghetti Aglio e Olio</name>
+    <emoji>🍝</emoji>
+    <cuisine>Italian</cuisine>
+    <category>dinner</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>10</cookTime>
+    <baseServings>2</baseServings>
+    <calories>430</calories>
+    <tags>italian,under-15-min,pantry-staple,minimalist,quick</tags>
+    <description>Classic Roman pasta tossed in fragrant garlic-infused extra-virgin olive oil, red chili flakes, and fresh parsley.</description>
+    <ingredients>
+      <ingredient ref="pasta" amount="200" unit="g" optional="false" />
+      <ingredient ref="olive-oil" amount="4" unit="tbsp" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="6" unit="cloves" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="parsley" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="parmesan" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="1000" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="9">Boil pasta in generously salted water for 9 minutes until al dente. Reserve 100 ml of starchy pasta water before draining.</step>
+      <step order="2" timer="3">In a wide skillet, gently warm olive oil and thinly sliced garlic over low heat for 3 minutes until golden (do not burn).</step>
+      <step order="3">Add chili flakes/powder and a splash of the reserved pasta water to create an emulsion.</step>
+      <step order="4" timer="2">Toss in the drained pasta and chopped parsley over medium heat for 2 minutes until glossy and coated.</step>
+      <step order="5">Serve immediately with optional grated parmesan.</step>
+    </steps>
+    <tips>Starchy pasta water is the magic ingredient that turns oil and garlic into a silky sauce.</tips>
+    <nutrition protein="12" carbs="62" fat="16" />
+  </recipe>
+
+  <!-- 18. Creamy Tomato Basil Pasta -->
+  <recipe id="creamy-tomato-pasta">
+    <name>Creamy Tomato &amp; Herb Pasta</name>
+    <emoji>🍝</emoji>
+    <cuisine>Italian</cuisine>
+    <category>dinner</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>18</cookTime>
+    <baseServings>3</baseServings>
+    <calories>460</calories>
+    <tags>italian,comfort-food,creamy,family-favorite</tags>
+    <description>Al dente penne coated in a rich, garlicky tomato-cream sauce scented with Italian herbs and parmesan.</description>
+    <ingredients>
+      <ingredient ref="pasta" amount="250" unit="g" optional="false" />
+      <ingredient ref="tomato-puree" amount="300" unit="ml" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="olive-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="cream" amount="80" unit="ml" optional="false" />
+      <ingredient ref="oregano" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="parmesan" amount="30" unit="g" optional="true" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="1000" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="10">Cook pasta in salted boiling water for 10 minutes until al dente. Drain and reserve a splash of pasta water.</step>
+      <step order="2" timer="4">Heat olive oil in a pan; saute finely chopped onion and garlic for 4 minutes until soft.</step>
+      <step order="3" timer="6">Pour in tomato puree, oregano, salt, and black pepper. Simmer for 6 minutes until thickened.</step>
+      <step order="4" timer="2">Lower heat, stir in fresh cream, and toss in the cooked pasta for 2 minutes.</step>
+      <step order="5">Top with grated parmesan and serve hot.</step>
+    </steps>
+    <tips>Add a pinch of sugar if your tomato puree tastes overly acidic.</tips>
+    <nutrition protein="13" carbs="60" fat="18" />
+  </recipe>
+
+  <!-- 19. Garlic Cheese Toast -->
+  <recipe id="garlic-cheese-toast">
+    <name>Crispy Garlic Cheese Toast</name>
+    <emoji>🧀</emoji>
+    <cuisine>Italian</cuisine>
+    <category>snack</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>4</prepTime>
+    <cookTime>6</cookTime>
+    <baseServings>2</baseServings>
+    <calories>310</calories>
+    <tags>under-15-min,cheesy,quick,kids-favorite</tags>
+    <description>Golden, crunchy bread slathered with garlic-herb butter and bubbling melted mozzarella-cheddar cheese.</description>
+    <ingredients>
+      <ingredient ref="bread" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="butter" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="3" unit="cloves" optional="false" />
+      <ingredient ref="cheddar-cheese" amount="80" unit="g" optional="false" />
+      <ingredient ref="oregano" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="black-pepper" amount="0.25" unit="tsp" optional="true" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="1" unit="tbsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Mix softened butter with finely minced garlic, oregano, and chopped coriander.</step>
+      <step order="2">Spread the garlic butter evenly onto one side of each bread slice and top generously with grated cheese.</step>
+      <step order="3" timer="5">Place on a covered skillet over low heat (or toast in an oven) for 5 minutes until the bottom is crisp and cheese melts.</step>
+      <step order="4">Sprinkle black pepper, slice diagonally, and serve immediately.</step>
+    </steps>
+    <tips>Covering the skillet traps steam and melts the cheese before the bread bottom burns.</tips>
+    <nutrition protein="11" carbs="28" fat="17" />
+  </recipe>
+
+  <!-- 20. Cheesy Broccoli & Herb Pasta -->
+  <recipe id="cheesy-herb-pasta">
+    <name>Cheesy Broccoli Herb Pasta</name>
+    <emoji>🍝</emoji>
+    <cuisine>Italian</cuisine>
+    <category>lunch</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>8</prepTime>
+    <cookTime>15</cookTime>
+    <baseServings>2</baseServings>
+    <calories>440</calories>
+    <tags>italian,kid-friendly,cheesy,one-pot</tags>
+    <description>Tender pasta and crisp-tender broccoli florets tossed in a light garlic-butter, parmesan, and herb sauce.</description>
+    <ingredients>
+      <ingredient ref="pasta" amount="180" unit="g" optional="false" />
+      <ingredient ref="broccoli" amount="150" unit="g" optional="false" />
+      <ingredient ref="butter" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="3" unit="cloves" optional="false" />
+      <ingredient ref="milk" amount="100" unit="ml" optional="false" />
+      <ingredient ref="cheddar-cheese" amount="60" unit="g" optional="false" />
+      <ingredient ref="oregano" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="800" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="9">Boil pasta in salted water for 9 minutes, adding broccoli florets during the last 3 minutes. Drain well.</step>
+      <step order="2" timer="2">In the same pot, melt butter and saute minced garlic for 1 minute.</step>
+      <step order="3" timer="3">Pour in milk, oregano, and black pepper; stir in cheese until melted into a smooth sauce.</step>
+      <step order="4">Toss pasta and broccoli into the cheese sauce until evenly coated and serve warm.</step>
+    </steps>
+    <tips>Blanching the broccoli in the pasta water saves a pot and keeps the florets bright green.</tips>
+    <nutrition protein="17" carbs="54" fat="17" />
+  </recipe>
+
+  <!-- 21. Veg Hakka Noodles -->
+  <recipe id="veg-hakka-noodles">
+    <name>Street-Style Veg Hakka Noodles</name>
+    <emoji>🍜</emoji>
+    <cuisine>Indo-Chinese</cuisine>
+    <category>dinner</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>12</prepTime>
+    <cookTime>10</cookTime>
+    <baseServings>3</baseServings>
+    <calories>360</calories>
+    <tags>indo-chinese,street-food,stir-fry,wok</tags>
+    <description>Wok-tossed noodles with crunchy julienned cabbage, carrots, bell peppers, soy sauce, and smoky garlic.</description>
+    <ingredients>
+      <ingredient ref="noodles" amount="200" unit="g" optional="false" />
+      <ingredient ref="cabbage" amount="100" unit="g" optional="false" />
+      <ingredient ref="carrot" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="bell-pepper" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="spring-onion" note="sliced" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="0.5" unit="inch" optional="true" />
+      <ingredient ref="soy-sauce" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="vinegar" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="1000" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="5">Boil noodles in salted water for 5 minutes until just cooked (al dente). Drain, rinse with cold water, and toss with a drop of oil.</step>
+      <step order="2" timer="3">Heat oil in a wok on high flame. Add minced garlic, ginger, and sliced veggies; stir-fry briskly for 3 minutes so they stay crunchy.</step>
+      <step order="3" timer="2">Add noodles, soy sauce, vinegar, black pepper, and salt. Toss vigorously over high heat for 2 minutes.</step>
+      <step order="4">Garnish with chopped spring onion greens and serve piping hot.</step>
+    </steps>
+    <tips>Keep the flame high and veggies thinly sliced so they sear without releasing water.</tips>
+    <nutrition protein="9" carbs="56" fat="11" />
+  </recipe>
+
+  <!-- 22. Chilli Paneer Dry -->
+  <recipe id="chilli-paneer">
+    <name>Crispy Chilli Paneer</name>
+    <emoji>🌶️</emoji>
+    <cuisine>Indo-Chinese</cuisine>
+    <category>snack</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>15</cookTime>
+    <baseServings>3</baseServings>
+    <calories>380</calories>
+    <tags>indo-chinese,appetizer,spicy,party-food</tags>
+    <description>Golden-fried paneer cubes tossed in a glossy, garlicky soy-chili glaze with crunchy capsicum and onions.</description>
+    <ingredients>
+      <ingredient ref="paneer" amount="250" unit="g" optional="false" />
+      <ingredient ref="bell-pepper" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="5" unit="cloves" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="all-purpose-flour" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="soy-sauce" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="tomato-ketchup" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="vinegar" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="spring-onion" note="sliced" amount="2" unit="pcs" optional="true" />
+      <ingredient ref="vegetable-oil" amount="4" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="60" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Toss paneer cubes with flour, a pinch of salt, and 1 tbsp water to form a light coating.</step>
+      <step order="2" timer="5">Shallow-fry coated paneer in 3 tbsp hot oil for 5 minutes until golden and crisp on all sides. Drain on paper towel.</step>
+      <step order="3" timer="3">In the remaining 1 tbsp oil, stir-fry garlic, ginger, green chilies, cubed onions, and bell pepper on high heat for 3 minutes.</step>
+      <step order="4" timer="2">Add soy sauce, tomato ketchup, vinegar, and 40 ml water; bubble for 1 minute until glossy.</step>
+      <step order="5">Toss in the crispy paneer cubes to coat evenly. Top with spring onions and serve immediately.</step>
+    </steps>
+    <tips>Toss the paneer in the sauce right before serving so the crust stays crunchy.</tips>
+    <nutrition protein="15" carbs="22" fat="26" />
+  </recipe>
+
+  <!-- 23. Veg Fried Rice -->
+  <recipe id="veg-fried-rice">
+    <name>Wok-Tossed Veg Fried Rice</name>
+    <emoji>🍚</emoji>
+    <cuisine>Indo-Chinese</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>10</cookTime>
+    <baseServings>3</baseServings>
+    <calories>310</calories>
+    <tags>leftover-rice,quick,vegan,lunchbox</tags>
+    <description>Fluffy day-old rice stir-fried on high heat with sweet corn, French beans, carrots, garlic, and umami soy sauce.</description>
+    <ingredients>
+      <ingredient ref="rice" amount="350" unit="g" optional="false" />
+      <ingredient ref="carrot" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="french-beans" amount="60" unit="g" optional="false" />
+      <ingredient ref="sweet-corn" amount="50" unit="g" optional="true" />
+      <ingredient ref="spring-onion" note="sliced" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="soy-sauce" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="vinegar" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="3">Heat oil in a wok on high heat. Saute minced garlic and spring onion whites for 30 seconds, then add finely diced carrot, beans, and corn for 3 minutes.</step>
+      <step order="2" timer="4">Add chilled cooked rice, breaking up any clumps. Stir-fry for 4 minutes until heated through.</step>
+      <step order="3">Drizzle soy sauce, vinegar, black pepper, and salt around the edges of the wok. Toss well for 1 minute.</step>
+      <step order="4">Finish with spring onion greens and serve hot.</step>
+    </steps>
+    <tips>Chilled leftover rice gives the best non-sticky grains for fried rice.</tips>
+    <nutrition protein="7" carbs="52" fat="9" />
+  </recipe>
+
+  <!-- 24. Garlic Egg Fried Rice -->
+  <recipe id="garlic-egg-fried-rice">
+    <name>Garlic Egg Fried Rice</name>
+    <emoji>🍳</emoji>
+    <cuisine>Chinese</cuisine>
+    <category>dinner</category>
+    <diet>non-veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>10</cookTime>
+    <baseServings>2</baseServings>
+    <calories>390</calories>
+    <tags>under-15-min,quick,high-protein,one-pan</tags>
+    <description>Golden, aromatic fried rice loaded with fluffy scrambled eggs, crispy garlic, soy sauce, and spring onions.</description>
+    <ingredients>
+      <ingredient ref="rice" amount="300" unit="g" optional="false" />
+      <ingredient ref="eggs" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="5" unit="cloves" optional="false" />
+      <ingredient ref="spring-onion" note="sliced" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="soy-sauce" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.5" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="2">Heat 1 tbsp oil in a wok. Pour in beaten eggs and scramble softly for 2 minutes. Push to one side.</step>
+      <step order="2" timer="2">Add remaining oil and minced garlic; fry until fragrant and lightly golden.</step>
+      <step order="3" timer="4">Add cold cooked rice, soy sauce, black pepper, and salt. Toss everything together on high heat for 4 minutes.</step>
+      <step order="4">Scatter chopped spring onions on top and serve immediately.</step>
+    </steps>
+    <tips>Drizzling soy sauce onto the hot wok wall rather than directly on the rice adds smoky wok aroma.</tips>
+    <nutrition protein="15" carbs="48" fat="15" />
+  </recipe>
+
+  <!-- 25. Classic French Omelette -->
+  <recipe id="classic-french-omelette">
+    <name>Classic Herb &amp; Cheese Omelette</name>
+    <emoji>🍳</emoji>
+    <cuisine>Continental</cuisine>
+    <category>breakfast</category>
+    <diet>non-veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>3</prepTime>
+    <cookTime>5</cookTime>
+    <baseServings>1</baseServings>
+    <calories>310</calories>
+    <tags>under-15-min,keto-friendly,high-protein,quick</tags>
+    <description>Tender, buttery folded omelette with a creamy center of melted cheddar and black pepper.</description>
+    <ingredients>
+      <ingredient ref="eggs" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="butter" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="cheddar-cheese" amount="30" unit="g" optional="true" />
+      <ingredient ref="milk" amount="1" unit="tbsp" optional="true" />
+      <ingredient ref="black-pepper" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="parsley" amount="1" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="0.25" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Beat eggs with milk, salt, and black pepper until completely uniform with no streaks.</step>
+      <step order="2" timer="2">Melt butter in an 8-inch non-stick skillet over medium-low heat until foaming.</step>
+      <step order="3" timer="3">Pour in eggs and stir gently with a spatula while shaking the pan for 2 minutes until small curds form and top is just set.</step>
+      <step order="4">Sprinkle cheese and herbs down the center, fold into thirds, and slide onto a warm plate.</step>
+    </steps>
+    <tips>Keep the heat gentle so the outside stays pale gold and tender, never browned.</tips>
+    <nutrition protein="22" carbs="2" fat="24" />
+  </recipe>
+
+  <!-- 26. Creamy Mushroom Soup -->
+  <recipe id="creamy-mushroom-soup">
+    <name>Velvety Garlic Mushroom Soup</name>
+    <emoji>🍄</emoji>
+    <cuisine>Continental</cuisine>
+    <category>dinner</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>18</cookTime>
+    <baseServings>3</baseServings>
+    <calories>230</calories>
+    <tags>cozy,soup,low-carb,winter</tags>
+    <description>Earthy sautéed button mushrooms simmered with garlic, herbs, and a splash of cream for a soul-warming bowl.</description>
+    <ingredients>
+      <ingredient ref="mushroom" amount="300" unit="g" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="butter" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="all-purpose-flour" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="milk" amount="200" unit="ml" optional="false" />
+      <ingredient ref="cream" amount="40" unit="ml" optional="true" />
+      <ingredient ref="oregano" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="350" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="6">Melt butter in a pot. Saute sliced mushrooms, onion, and garlic for 6 minutes until mushrooms brown and release their aroma.</step>
+      <step order="2" timer="2">Sprinkle flour over the mushrooms and stir for 2 minutes to cook out the raw flour taste.</step>
+      <step order="3" timer="8">Gradually whisk in 350 ml water and milk. Add oregano, black pepper, and salt; simmer 8 minutes until thickened.</step>
+      <step order="4">Blend half (or all) of the soup until smooth, swirl in fresh cream, and serve with toasted bread.</step>
+    </steps>
+    <tips>Reserve a few sautéed mushroom slices before blending to float on top as a garnish.</tips>
+    <nutrition protein="7" carbs="14" fat="16" />
+  </recipe>
+
+  <!-- 27. Garlic Butter Prawns -->
+  <recipe id="garlic-butter-prawns">
+    <name>Lemon Garlic Butter Prawns</name>
+    <emoji>🦐</emoji>
+    <cuisine>Continental</cuisine>
+    <category>dinner</category>
+    <diet>non-veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>7</cookTime>
+    <baseServings>2</baseServings>
+    <calories>290</calories>
+    <tags>under-15-min,seafood,high-protein,keto-friendly</tags>
+    <description>Juicy, succulent prawns pan-seared in sizzling garlic butter, bright lemon juice, and fresh herbs in 12 minutes flat.</description>
+    <ingredients>
+      <ingredient ref="prawns" amount="300" unit="g" optional="false" />
+      <ingredient ref="butter" amount="2.5" unit="tbsp" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="5" unit="cloves" optional="false" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.25" unit="tsp" optional="true" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="parsley" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="0.5" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Pat cleaned prawns dry and season with salt and black pepper.</step>
+      <step order="2" timer="3">Melt 1.5 tbsp butter in a wide skillet over medium-high heat. Sear prawns in a single layer for 3 minutes, flipping halfway, until pink.</step>
+      <step order="3" timer="2">Lower heat, add remaining butter, minced garlic, and chili flakes/powder. Toss for 2 minutes until garlic is fragrant.</step>
+      <step order="4">Squeeze fresh lemon juice over the pan, scatter chopped parsley, and serve immediately.</step>
+    </steps>
+    <tips>Do not overcook prawns—as soon as they curl into a C-shape and turn opaque pink, they are done.</tips>
+    <nutrition protein="28" carbs="3" fat="18" />
+  </recipe>
+
+  <!-- 28. Banana Oat Pancakes -->
+  <recipe id="banana-oat-pancakes">
+    <name>Fluffy Banana Oat Pancakes</name>
+    <emoji>🥞</emoji>
+    <cuisine>Continental</cuisine>
+    <category>breakfast</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>10</cookTime>
+    <baseServings>2</baseServings>
+    <calories>310</calories>
+    <tags>under-15-min,healthy,wholesome,refined-sugar-free</tags>
+    <description>Naturally sweet, blender-easy pancakes made with ripe bananas, rolled oats, eggs, and a drizzle of honey.</description>
+    <ingredients>
+      <ingredient ref="banana" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="oats" amount="100" unit="g" optional="false" />
+      <ingredient ref="eggs" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="milk" amount="80" unit="ml" optional="false" />
+      <ingredient ref="baking-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="cinnamon" amount="0.25" unit="tsp" optional="true" />
+      <ingredient ref="butter" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="honey" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="0.25" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="1">Blend oats, ripe bananas, eggs, milk, baking powder, cinnamon, and salt for 45 seconds until smooth. Let rest 2 minutes.</step>
+      <step order="2" timer="4">Lightly butter a non-stick skillet over medium heat. Pour quarter-cup portions and cook 2 to 3 minutes until bubbles form.</step>
+      <step order="3" timer="2">Flip carefully and cook 2 minutes more until golden brown.</step>
+      <step order="4">Stack warm pancakes and drizzle with honey.</step>
+    </steps>
+    <tips>Spotty, overripe bananas give the best natural sweetness and fluffiness.</tips>
+    <nutrition protein="12" carbs="46" fat="9" />
+  </recipe>
+
+  <!-- 29. Crispy Masala Corn -->
+  <recipe id="crispy-masala-corn">
+    <name>Butter Masala Sweet Corn</name>
+    <emoji>🌽</emoji>
+    <cuisine>Quick Snack</cuisine>
+    <category>snack</category>
+    <diet>jain-friendly</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>3</prepTime>
+    <cookTime>5</cookTime>
+    <baseServings>2</baseServings>
+    <calories>190</calories>
+    <tags>under-15-min,jain-friendly,street-food,5-minute</tags>
+    <description>Steaming hot sweet corn kernels tossed with melted butter, zesty chaat masala, chili powder, and fresh lemon.</description>
+    <ingredients>
+      <ingredient ref="sweet-corn" amount="250" unit="g" optional="false" />
+      <ingredient ref="butter" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="chaat-masala" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="false" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="1" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="300" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="4">Boil sweet corn kernels in salted water for 4 minutes until plump and tender. Drain well.</step>
+      <step order="2">While piping hot, transfer corn to a bowl and stir in butter until melted.</step>
+      <step order="3">Toss with chaat masala, red chili powder, lemon juice, and chopped coriander. Serve in cups.</step>
+    </steps>
+    <tips>Serve immediately while the butter is still melted and glossy.</tips>
+    <nutrition protein="5" carbs="28" fat="8" />
+  </recipe>
+
+  <!-- 30. Tangy Chickpea Chaat -->
+  <recipe id="chickpea-chaat">
+    <name>Zesty Chickpea Chaat Salad</name>
+    <emoji>🥗</emoji>
+    <cuisine>Quick Snack</cuisine>
+    <category>snack</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>8</prepTime>
+    <cookTime>2</cookTime>
+    <baseServings>2</baseServings>
+    <calories>250</calories>
+    <tags>under-15-min,high-protein,no-cook,vegan,refreshing</tags>
+    <description>Protein-packed boiled chickpeas tossed with crisp cucumber, juicy tomatoes, onions, chaat masala, and lemon juice.</description>
+    <ingredients>
+      <ingredient ref="chickpeas" amount="250" unit="g" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="0.5" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="cucumber" amount="0.5" unit="pcs" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="1" unit="pcs" optional="true" />
+      <ingredient ref="chaat-masala" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="cumin-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="false" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="pomegranate" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="0.5" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Finely dice onion, tomato, cucumber, and green chili.</step>
+      <step order="2">In a mixing bowl, combine boiled chickpeas with all the diced vegetables.</step>
+      <step order="3">Sprinkle chaat masala, roasted cumin powder, salt, and squeeze fresh lemon juice over top.</step>
+      <step order="4">Toss well, garnish with coriander and pomegranate seeds, and serve chilled or fresh.</step>
+    </steps>
+    <tips>Add a handful of crushed roasted peanuts for extra crunch.</tips>
+    <nutrition protein="12" carbs="40" fat="4" />
+  </recipe>
+
+  <!-- 31. Masala Bread Upma -->
+  <recipe id="masala-bread-upma">
+    <name>South Indian Masala Bread Upma</name>
+    <emoji>🍞</emoji>
+    <cuisine>Quick Snack</cuisine>
+    <category>snack</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>8</cookTime>
+    <baseServings>2</baseServings>
+    <calories>290</calories>
+    <tags>under-15-min,leftover-bread,quick,comfort-food</tags>
+    <description>Toasted bread cubes tossed in a tangy onion-tomato masala tempered with mustard seeds and curry leaves.</description>
+    <ingredients>
+      <ingredient ref="bread" amount="5" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="mustard-seeds" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="curry-leaves" amount="8" unit="pcs" optional="true" />
+      <ingredient ref="turmeric" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="1" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="0.5" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Cut bread slices into 1-inch bite-sized cubes.</step>
+      <step order="2" timer="3">Heat oil in a wide pan, crackle mustard seeds and curry leaves, then saute chopped onion and green chili for 3 minutes.</step>
+      <step order="3" timer="3">Add chopped tomato, turmeric, red chili powder, and salt. Cook 3 minutes until soft and saucy.</step>
+      <step order="4" timer="2">Toss in the bread cubes gently for 2 minutes until coated and lightly crisped on the edges.</step>
+      <step order="5">Garnish with fresh coriander and serve hot.</step>
+    </steps>
+    <tips>Slightly stale or toasted bread cubes hold their shape much better than ultra-soft fresh bread.</tips>
+    <nutrition protein="8" carbs="40" fat="11" />
+  </recipe>
+
+  <!-- 32. Jeera Aloo -->
+  <recipe id="jeera-aloo">
+    <name>Crispy Jeera Aloo</name>
+    <emoji>🥔</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>8</prepTime>
+    <cookTime>12</cookTime>
+    <baseServings>3</baseServings>
+    <calories>220</calories>
+    <tags>north-indian,everyday,gluten-free,vegan,tiffin</tags>
+    <description>Golden-edged baby or cubed potatoes pan-roasted with generous cumin seeds, turmeric, ginger, and coriander.</description>
+    <ingredients>
+      <ingredient ref="potato" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="0.5" unit="inch" optional="true" />
+      <ingredient ref="green-chili" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="coriander-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="asafoetida" amount="0.25" unit="tsp" optional="true" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="true" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Use boiled, peeled, and cubed potatoes so they crisp up without turning mushy.</step>
+      <step order="2" timer="2">Heat oil in a wide pan, add cumin seeds and asafoetida. Let cumin turn aromatic and dark brown.</step>
+      <step order="3" timer="6">Add cubed potatoes, turmeric, and salt. Roast undisturbed for 3 minutes, then toss and crisp for another 3 minutes.</step>
+      <step order="4" timer="2">Sprinkle coriander powder, red chili powder, green chili, and ginger. Toss for 2 minutes.</step>
+      <step order="5">Finish with lemon juice and fresh coriander. Serve with dal and rotis.</step>
+    </steps>
+    <tips>Letting boiled potatoes cool completely before cubing prevents them from breaking in the pan.</tips>
+    <nutrition protein="4" carbs="32" fat="9" />
+  </recipe>
+
+  <!-- 33. Masala Chai -->
+  <recipe id="masala-chai">
+    <name>Kadak Adrak Elaichi Chai</name>
+    <emoji>☕</emoji>
+    <cuisine>Indian</cuisine>
+    <category>breakfast</category>
+    <diet>jain-friendly</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>2</prepTime>
+    <cookTime>6</cookTime>
+    <baseServings>2</baseServings>
+    <calories>95</calories>
+    <tags>under-15-min,tea-time,jain-friendly,cozy,indian-classic</tags>
+    <description>Rich, aromatic Indian milk tea brewed with crushed fresh ginger, green cardamom, and strong black tea leaves.</description>
+    <ingredients>
+      <ingredient ref="milk" amount="200" unit="ml" optional="false" />
+      <ingredient ref="tea-leaves" amount="2" unit="tsp" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="0.5" unit="inch" optional="false" />
+      <ingredient ref="cardamom" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="sugar" amount="2" unit="tsp" optional="true" />
+      <ingredient ref="water" amount="150" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="2">Bring 150 ml water, crushed ginger, and lightly bruised cardamom pods to a rolling boil for 2 minutes.</step>
+      <step order="2" timer="2">Add black tea leaves and simmer for 2 minutes until deep amber.</step>
+      <step order="3" timer="2">Pour in milk and sugar; bring to a boil and simmer for 2 minutes, ladling occasionally for frothy texture.</step>
+      <step order="4">Strain into warm cups and serve immediately.</step>
+    </steps>
+    <tips>Crushing the ginger in a mortar and pestle instead of slicing releases far more flavor.</tips>
+    <nutrition protein="3" carbs="12" fat="4" />
+  </recipe>
+
+  <!-- 34. Aloo Paratha -->
+  <recipe id="aloo-paratha">
+    <name>Punjabi Stuffed Aloo Paratha</name>
+    <emoji>🫓</emoji>
+    <cuisine>Indian</cuisine>
+    <category>breakfast</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>15</cookTime>
+    <baseServings>3</baseServings>
+    <calories>340</calories>
+    <tags>north-indian,breakfast,comfort-food,tiffin</tags>
+    <description>Crisp, golden whole-wheat flatbreads stuffed with spiced mashed potatoes, green chilies, and fresh coriander, served with butter.</description>
+    <ingredients>
+      <ingredient ref="wheat-flour" amount="200" unit="g" optional="false" />
+      <ingredient ref="potato" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="0.5" unit="inch" optional="true" />
+      <ingredient ref="cumin-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="ghee" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="butter" amount="1" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="120" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Knead whole wheat flour with a pinch of salt and 120 ml water into a soft, pliable dough. Rest 10 minutes.</step>
+      <step order="2">Mash boiled potatoes until completely lump-free. Mix in green chili, ginger, cumin powder, red chili powder, coriander, and salt.</step>
+      <step order="3">Divide dough and filling into 6 equal balls. Flatten a dough ball, place filling in center, seal edges, and roll gently into a 7-inch disc.</step>
+      <step order="4" timer="3">Cook on a hot tawa for 2 to 3 minutes, flipping and brushing with ghee until golden brown spots appear on both sides.</step>
+      <step order="5">Top with a dollop of butter and serve hot with chilled curd.</step>
+    </steps>
+    <tips>Make sure the potato filling is completely cool and dry so it doesn't tear the dough while rolling.</tips>
+    <nutrition protein="8" carbs="52" fat="11" />
+  </recipe>
+
+  <!-- 35. Moong Dal Khichdi -->
+  <recipe id="masala-khichdi">
+    <name>Comforting Moong Dal Khichdi</name>
+    <emoji>🍲</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>jain-friendly</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>15</cookTime>
+    <baseServings>3</baseServings>
+    <calories>270</calories>
+    <tags>comfort-food,one-pot,jain-friendly,light,gut-friendly</tags>
+    <description>Silky, soothing one-pot rice and yellow moong dal porridge tempered with pure ghee, cumin, and turmeric.</description>
+    <ingredients>
+      <ingredient ref="rice" amount="120" unit="g" optional="false" />
+      <ingredient ref="moong-dal" amount="100" unit="g" optional="false" />
+      <ingredient ref="ghee" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="asafoetida" amount="0.25" unit="tsp" optional="true" />
+      <ingredient ref="ginger" note="grated" amount="0.5" unit="inch" optional="true" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="750" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Rinse rice and moong dal together until the water runs clear.</step>
+      <step order="2" timer="2">Heat 1 tbsp ghee in a pressure cooker; crackle cumin seeds, asafoetida, and grated ginger for 1 minute.</step>
+      <step order="3" timer="12">Add rice, dal, turmeric, salt, and 750 ml water. Pressure cook for 4 whistles (about 12 minutes) until soft and creamy.</step>
+      <step order="4">Drizzle remaining ghee on top and serve warm with curd or papad.</step>
+    </steps>
+    <tips>Use a 1:3.5 grain-to-water ratio for a soft, spoonable restaurant-style khichdi.</tips>
+    <nutrition protein="10" carbs="40" fat="8" />
+  </recipe>
+
+  <!-- 36. Gajar Ka Halwa -->
+  <recipe id="gajar-ka-halwa">
+    <name>Classic Gajar Ka Halwa</name>
+    <emoji>🥕</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dessert</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>4</baseServings>
+    <calories>330</calories>
+    <tags>winter-special,sweet,festive,indian-dessert</tags>
+    <description>Grated sweet carrots slow-simmered in whole milk and ghee until caramelized, scented with cardamom and topped with nuts.</description>
+    <ingredients>
+      <ingredient ref="carrot" amount="500" unit="g" optional="false" />
+      <ingredient ref="milk" amount="500" unit="ml" optional="false" />
+      <ingredient ref="ghee" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="sugar" amount="80" unit="g" optional="false" />
+      <ingredient ref="cardamom" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="cashew" amount="12" unit="pcs" optional="true" />
+      <ingredient ref="raisins" amount="15" unit="g" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="5">Heat 2 tbsp ghee in a wide kadai and saute finely grated carrots for 5 minutes until they soften slightly.</step>
+      <step order="2" timer="15">Pour in milk, bring to a boil, and simmer uncovered for 15 minutes, stirring occasionally, until milk reduces completely.</step>
+      <step order="3" timer="5">Add sugar, remaining ghee, and crushed cardamom. Cook for 5 minutes until glossy and rich.</step>
+      <step order="4">Fold in cashews and raisins and serve warm.</step>
+    </steps>
+    <tips>Use juicy red winter carrots when in season for natural sweetness and vibrant color.</tips>
+    <nutrition protein="6" carbs="42" fat="15" />
+  </recipe>
+
+  <!-- 37. Paneer Tikka -->
+  <recipe id="paneer-tikka">
+    <name>Smoky Tawa Paneer Tikka</name>
+    <emoji>🍢</emoji>
+    <cuisine>Indian</cuisine>
+    <category>snack</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>10</cookTime>
+    <baseServings>3</baseServings>
+    <calories>310</calories>
+    <tags>north-indian,high-protein,party-food,appetizer</tags>
+    <description>Yogurt-and-spice marinated paneer cubes, onions, and bell peppers pan-seared to charred perfection.</description>
+    <ingredients>
+      <ingredient ref="paneer" amount="250" unit="g" optional="false" />
+      <ingredient ref="curd" amount="100" unit="g" optional="false" />
+      <ingredient ref="bell-pepper" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="3" unit="cloves" optional="false" />
+      <ingredient ref="red-chili-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="chaat-masala" amount="0.5" unit="tsp" optional="true" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="false" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Whisk thick curd with ginger-garlic paste, chili powder, turmeric, garam masala, lemon juice, 1 tbsp oil, and salt.</step>
+      <step order="2">Coat cubed paneer, bell pepper squares, and onion petals gently in the marinade. Rest 10 minutes.</step>
+      <step order="3" timer="8">Heat remaining oil on a cast-iron tawa or skillet. Sear paneer and veggies for 8 minutes, turning carefully until charred on edges.</step>
+      <step order="4">Dust with chaat masala and serve hot with mint chutney.</step>
+    </steps>
+    <tips>Pat curd dry in a strainer for 10 minutes first so the marinade clings tightly to the paneer.</tips>
+    <nutrition protein="16" carbs="10" fat="22" />
+  </recipe>
+
+  <!-- 38. South Indian Lemon Rice -->
+  <recipe id="lemon-rice">
+    <name>Tangy South Indian Lemon Rice</name>
+    <emoji>🍋</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>10</cookTime>
+    <baseServings>2</baseServings>
+    <calories>290</calories>
+    <tags>south-indian,under-15-min,lunchbox,vegan,tangy</tags>
+    <description>Bright golden rice tossed with crunchy peanuts, mustard seeds, curry leaves, turmeric, and fresh lemon juice.</description>
+    <ingredients>
+      <ingredient ref="rice" amount="300" unit="g" optional="false" />
+      <ingredient ref="lemon" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="peanut" amount="35" unit="g" optional="false" />
+      <ingredient ref="mustard-seeds" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="curry-leaves" amount="10" unit="pcs" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="asafoetida" amount="0.25" unit="tsp" optional="true" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="3">Heat oil in a pan. Fry peanuts for 3 minutes until golden and crunchy.</step>
+      <step order="2" timer="2">Add mustard seeds, curry leaves, slit green chilies, asafoetida, and turmeric; saute 1 minute on low heat.</step>
+      <step order="3" timer="2">Toss in cooked cooled rice and salt for 2 minutes until evenly coated in golden turmeric.</step>
+      <step order="4">Turn off heat, squeeze fresh lemon juice over top, fluff gently, and serve.</step>
+    </steps>
+    <tips>Always add lemon juice after turning off the heat so it stays bright and never turns bitter.</tips>
+    <nutrition protein="6" carbs="44" fat="10" />
+  </recipe>
+
+  <!-- 39. Classic Cinnamon French Toast -->
+  <recipe id="french-toast">
+    <name>Golden Cinnamon French Toast</name>
+    <emoji>🍞</emoji>
+    <cuisine>Continental</cuisine>
+    <category>breakfast</category>
+    <diet>non-veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>4</prepTime>
+    <cookTime>6</cookTime>
+    <baseServings>2</baseServings>
+    <calories>320</calories>
+    <tags>under-15-min,sweet-breakfast,quick,kids-favorite</tags>
+    <description>Custard-soaked bread slices pan-toasted in butter until crisp outside and pillowy inside, drizzled with honey.</description>
+    <ingredients>
+      <ingredient ref="bread" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="eggs" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="milk" amount="80" unit="ml" optional="false" />
+      <ingredient ref="cinnamon" amount="0.5" unit="tsp" optional="true" />
+      <ingredient ref="sugar" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="butter" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="honey" amount="2" unit="tbsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Whisk eggs, milk, sugar, and cinnamon in a shallow dish until smooth.</step>
+      <step order="2" timer="4">Melt butter on a skillet over medium heat. Dip each bread slice for 10 seconds per side and cook 2 minutes per side until golden.</step>
+      <step order="3">Serve warm drizzled with honey or sliced banana.</step>
+    </steps>
+    <tips>Day-old thick bread slices absorb the custard without falling apart.</tips>
+    <nutrition protein="11" carbs="38" fat="13" />
+  </recipe>
+
+  <!-- 40. Tomato Herb Bruschetta -->
+  <recipe id="tomato-bruschetta">
+    <name>Garlic Tomato Herb Bruschetta</name>
+    <emoji>🍅</emoji>
+    <cuisine>Italian</cuisine>
+    <category>snack</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>6</prepTime>
+    <cookTime>4</cookTime>
+    <baseServings>2</baseServings>
+    <calories>210</calories>
+    <tags>under-15-min,italian,fresh,appetizer,vegan</tags>
+    <description>Crisp olive-oil toasted bread rubbed with fresh garlic and piled high with juicy diced tomatoes and herbs.</description>
+    <ingredients>
+      <ingredient ref="bread" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="2" unit="cloves" optional="false" />
+      <ingredient ref="olive-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="parsley" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="oregano" amount="0.5" unit="tsp" optional="true" />
+      <ingredient ref="black-pepper" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="0.5" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Finely dice ripe tomatoes (discard excess watery seeds) and toss with 1 tbsp olive oil, chopped parsley, oregano, salt, and pepper.</step>
+      <step order="2" timer="4">Brush bread slices with remaining olive oil and toast in a skillet for 4 minutes until crisp and golden.</step>
+      <step order="3">Rub warm toast lightly with a halved raw garlic clove, spoon tomato mixture on top, and serve immediately.</step>
+    </steps>
+    <tips>Top the toasted bread right before eating so it stays crunchy.</tips>
+    <nutrition protein="5" carbs="24" fat="10" />
+  </recipe>
+
+  <!-- 41. Veg Hot and Sour Soup -->
+  <recipe id="hot-and-sour-soup">
+    <name>Indo-Chinese Hot &amp; Sour Soup</name>
+    <emoji>🍜</emoji>
+    <cuisine>Indo-Chinese</cuisine>
+    <category>dinner</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>8</prepTime>
+    <cookTime>10</cookTime>
+    <baseServings>3</baseServings>
+    <calories>140</calories>
+    <tags>soup,low-calorie,cozy,vegan,spicy</tags>
+    <description>Brothy, peppery-tangy vegetable soup packed with finely shredded cabbage, carrots, mushrooms, garlic, and soy sauce.</description>
+    <ingredients>
+      <ingredient ref="cabbage" amount="80" unit="g" optional="false" />
+      <ingredient ref="carrot" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="mushroom" amount="80" unit="g" optional="false" />
+      <ingredient ref="spring-onion" note="sliced" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="3" unit="cloves" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="0.5" unit="inch" optional="false" />
+      <ingredient ref="soy-sauce" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="vinegar" amount="1.5" unit="tbsp" optional="false" />
+      <ingredient ref="black-pepper" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="750" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="2">Heat oil in a pot; saute minced garlic, ginger, and spring onion whites for 1 minute.</step>
+      <step order="2" timer="2">Add finely shredded cabbage, carrot, and sliced mushrooms; stir-fry 2 minutes on high heat.</step>
+      <step order="3" timer="6">Pour in 750 ml water, soy sauce, black pepper, and salt. Simmer for 6 minutes.</step>
+      <step order="4">Stir in vinegar and spring onion greens. Serve steaming hot.</step>
+    </steps>
+    <tips>Freshly cracked black pepper gives this soup its signature warming heat.</tips>
+    <nutrition protein="4" carbs="16" fat="6" />
+  </recipe>
+
+  <!-- 42. Warm Apple Cinnamon Oats -->
+  <recipe id="apple-cinnamon-oats">
+    <name>Warm Apple Cinnamon Oatmeal</name>
+    <emoji>🍎</emoji>
+    <cuisine>Continental</cuisine>
+    <category>breakfast</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>3</prepTime>
+    <cookTime>5</cookTime>
+    <baseServings>1</baseServings>
+    <calories>280</calories>
+    <tags>under-15-min,healthy,fiber-rich,cozy,quick</tags>
+    <description>Creamy stovetop rolled oats simmered with diced sweet apple, cinnamon, honey, and crunchy almonds.</description>
+    <ingredients>
+      <ingredient ref="oats" amount="50" unit="g" optional="false" />
+      <ingredient ref="apple" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="milk" amount="200" unit="ml" optional="false" />
+      <ingredient ref="cinnamon" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="honey" amount="1" unit="tbsp" optional="true" />
+      <ingredient ref="almonds" amount="6" unit="pcs" optional="true" />
+      <ingredient ref="salt" amount="0.1" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="5">Combine oats, diced apple, milk, cinnamon, and a pinch of salt in a saucepan. Simmer over medium-low heat for 5 minutes, stirring often.</step>
+      <step order="2">Transfer to a bowl, drizzle with honey, and top with chopped almonds.</step>
+    </steps>
+    <tips>Swap milk for water + coconut milk for a dairy-free version.</tips>
+    <nutrition protein="9" carbs="44" fat="7" />
+  </recipe>
+
+  <!-- ==================== NEW RECIPES (v2) ==================== -->
+  <!-- Instant Rava Dosa -->
+  <recipe id="instant-rava-dosa">
+    <name>Instant Rava Dosa</name>
+    <emoji>🥞</emoji>
+    <cuisine>Indian</cuisine>
+    <category>breakfast</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>25</prepTime>
+    <cookTime>15</cookTime>
+    <baseServings>3</baseServings>
+    <calories>261</calories>
+    <tags>south-indian,crispy,no-fermentation,tiffin</tags>
+    <description>Lacy, crisp semolina-and-rice-flour dosas that need no fermenting, made from a thin batter with onion, pepper and cumin.</description>
+    <ingredients>
+      <ingredient ref="semolina" amount="100" unit="g" optional="false" />
+      <ingredient ref="rice-flour" amount="50" unit="g" optional="false" />
+      <ingredient ref="curd" amount="100" unit="g" optional="false" />
+      <ingredient ref="water" amount="450" unit="ml" optional="false" />
+      <ingredient ref="onion" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="black-pepper" note="crushed" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="curry-leaves" note="torn" amount="8" unit="pcs" optional="true" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="3" unit="tbsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="15">Whisk semolina, rice flour, curd, salt and water into a thin, runny batter (like buttermilk). Rest it for 15 minutes so the semolina softens.</step>
+      <step order="2">Stir in the onion, green chili, ginger, cumin, crushed pepper, coriander and curry leaves. Add a splash of water if the batter has thickened.</step>
+      <step order="3">Heat a non-stick tawa or wide pan on medium-high until a water drop sizzles away at once. Lightly grease it.</step>
+      <step order="4">Stir the batter well (the semolina settles) and pour it from a height, in a lacy circular pattern starting at the edges and filling inward. Do not spread it.</step>
+      <step order="5" timer="2">Drizzle a little oil around the edges and cook about 2 minutes until the underside is deep golden and crisp. No need to flip.</step>
+      <step order="6">Fold the dosa in half and serve straight away with coconut chutney or sambar.</step>
+    </steps>
+    <tips>The batter must be thin and pourable. If the dosa does not form holes, add 3-4 tbsp more water and stir before every dosa.</tips>
+    <nutrition protein="7" carbs="38" fat="9" />
+  </recipe>
+
+  <!-- Masala Omelette Sandwich -->
+  <recipe id="masala-omelette-sandwich">
+    <name>Masala Omelette Sandwich</name>
+    <emoji>🥪</emoji>
+    <cuisine>Indian</cuisine>
+    <category>breakfast</category>
+    <diet>non-veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>8</cookTime>
+    <baseServings>2</baseServings>
+    <calories>360</calories>
+    <tags>street-style,quick,egg,toasted</tags>
+    <description>Spiced Indian-style omelette folded between buttery toasted bread, the kind sold at roadside stalls.</description>
+    <ingredients>
+      <ingredient ref="bread" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="eggs" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="butter" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="chaat-masala" amount="0.5" unit="tsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Beat the eggs with onion, green chili, tomato, coriander, salt and pepper until frothy.</step>
+      <step order="2">Melt 1 tbsp butter in a non-stick pan on medium heat. Pour in the egg mixture and spread it into a square about the size of your bread.</step>
+      <step order="3" timer="2">Cook 2 minutes until set underneath, flip, and cook 1 more minute. Sprinkle chaat masala if using.</step>
+      <step order="4">Butter the bread slices and toast them in the same pan until golden on both sides.</step>
+      <step order="5">Place the omelette between two slices, trim the edges if needed, cut diagonally, and serve hot with ketchup.</step>
+    </steps>
+    <tips>Fold the omelette to fit the bread while it is still hot; it will hold its shape as it cools.</tips>
+    <nutrition protein="17" carbs="28" fat="20" />
+  </recipe>
+
+  <!-- Savory Masala Oats -->
+  <recipe id="savory-masala-oats">
+    <name>Savory Masala Oats</name>
+    <emoji>🥣</emoji>
+    <cuisine>Indian</cuisine>
+    <category>breakfast</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>10</cookTime>
+    <baseServings>2</baseServings>
+    <calories>240</calories>
+    <tags>healthy,one-pot,high-fibre,desi-breakfast</tags>
+    <description>Rolled oats cooked like upma with onion, tomato, carrot and peas, finished with a squeeze of lemon.</description>
+    <ingredients>
+      <ingredient ref="oats" amount="80" unit="g" optional="false" />
+      <ingredient ref="onion" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="carrot" note="grated" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="green-peas" amount="50" unit="g" optional="false" />
+      <ingredient ref="vegetable-oil" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="mustard-seeds" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="cumin-seeds" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="curry-leaves" amount="6" unit="pcs" optional="true" />
+      <ingredient ref="turmeric" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="300" unit="ml" optional="false" />
+      <ingredient ref="coriander-leaves" note="chopped" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Heat oil in a pan. Add mustard seeds and cumin; when they crackle, add curry leaves.</step>
+      <step order="2" timer="2">Add onion and saute 2 minutes until soft, then add tomato and cook until it turns pulpy.</step>
+      <step order="3" timer="2">Stir in carrot, peas, turmeric, chili powder and salt. Cook 2 minutes.</step>
+      <step order="4">Pour in the water and bring to a boil. Add the oats and stir.</step>
+      <step order="5" timer="3">Simmer on medium-low for 3 minutes, stirring, until thick and creamy. Finish with coriander and a squeeze of lemon.</step>
+    </steps>
+    <tips>Use rolled oats, not instant, for a better texture. Add a little hot water if it thickens too much while standing.</tips>
+    <nutrition protein="8" carbs="34" fat="8" />
+  </recipe>
+
+  <!-- Moong Dal Cheela -->
+  <recipe id="moong-dal-cheela">
+    <name>Moong Dal Cheela</name>
+    <emoji>🥞</emoji>
+    <cuisine>Indian</cuisine>
+    <category>breakfast</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>15</cookTime>
+    <baseServings>2</baseServings>
+    <calories>248</calories>
+    <tags>protein-rich,high-protein,pancake,gluten-free</tags>
+    <description>Savory lentil crepes made from soaked moong dal blended with ginger and green chili, packed with protein.</description>
+    <ingredients>
+      <ingredient ref="moong-dal" amount="150" unit="g" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="green-chili" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="cumin-seeds" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="onion" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="100" unit="ml" optional="false" />
+      <ingredient ref="asafoetida" amount="1" unit="pinch" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Wash the moong dal and soak it in water for 3-4 hours (or overnight). Drain well.</step>
+      <step order="2">Blend the dal with ginger, green chili, cumin, turmeric, salt and about 100 ml water into a smooth, pourable batter, slightly thicker than dosa batter.</step>
+      <step order="3">Stir in the onion, coriander and asafoetida.</step>
+      <step order="4">Heat a non-stick pan on medium and grease lightly. Pour a ladle of batter and spread gently into a 15 cm round.</step>
+      <step order="5" timer="3">Drizzle oil around the edge. Cook 3 minutes until golden and set, flip and cook 1 more minute. Serve with mint chutney or curd.</step>
+    </steps>
+    <tips>Soak the dal in the evening and blend in the morning; the batter keeps 1 day in the fridge.</tips>
+    <nutrition protein="14" carbs="30" fat="8" />
+  </recipe>
+
+  <!-- Peanut Butter Banana Toast -->
+  <recipe id="peanut-butter-banana-toast">
+    <name>Peanut Butter Banana Toast</name>
+    <emoji>🍞</emoji>
+    <cuisine>Continental</cuisine>
+    <category>breakfast</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>3</cookTime>
+    <baseServings>2</baseServings>
+    <calories>400</calories>
+    <tags>quick,no-cook,energy,kids-friendly</tags>
+    <description>Crunchy toast spread with peanut butter, layered with sliced banana and a dusting of cinnamon.</description>
+    <ingredients>
+      <ingredient ref="bread" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="peanut-butter" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="banana" note="sliced" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="honey" amount="2" unit="tsp" optional="true" />
+      <ingredient ref="cinnamon" note="ground" amount="0.25" unit="tsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="3">Toast the bread slices until golden and crisp.</step>
+      <step order="2">Spread peanut butter generously over each hot slice so it melts slightly.</step>
+      <step order="3">Arrange banana slices on top. Drizzle with honey and sprinkle cinnamon. Serve immediately.</step>
+    </steps>
+    <tips>Use slightly under-ripe bananas if you want slices that hold their shape; very ripe ones are sweeter and mash easily.</tips>
+    <nutrition protein="12" carbs="52" fat="16" />
+  </recipe>
+
+  <!-- Vegetable Pulao -->
+  <recipe id="vegetable-pulao">
+    <name>Vegetable Pulao</name>
+    <emoji>🍚</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>4</baseServings>
+    <calories>262</calories>
+    <tags>one-pot,rice,lunchbox,mild</tags>
+    <description>Fragrant basmati rice cooked with whole spices and vegetables, a mild one-pot meal that pairs with raita.</description>
+    <ingredients>
+      <ingredient ref="basmati-rice" amount="200" unit="g" optional="false" />
+      <ingredient ref="onion" note="thinly sliced" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="carrot" note="diced" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="french-beans" note="chopped" amount="50" unit="g" optional="false" />
+      <ingredient ref="green-peas" amount="60" unit="g" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="3" unit="cloves" optional="false" />
+      <ingredient ref="green-chili" note="slit" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="bay-leaf" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="cinnamon" note="stick" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="cardamom" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="cloves" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="1.25" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="400" unit="ml" optional="false" />
+      <ingredient ref="mint-leaves" note="chopped" amount="2" unit="tbsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="20">Wash the rice until the water runs clear, then soak it in water for 20 minutes. Drain.</step>
+      <step order="2">Heat oil in a heavy pot. Add cumin, bay leaf, cinnamon, cardamom and cloves; let them sizzle for 30 seconds.</step>
+      <step order="3" timer="3">Add onion and saute 3 minutes until golden. Add ginger, garlic and green chili and cook 1 minute.</step>
+      <step order="4">Add carrot, beans and peas and stir for 2 minutes. Add the drained rice and gently fry for 1 minute.</step>
+      <step order="5">Pour in 400 ml water, add salt and mint, and bring to a boil.</step>
+      <step order="6" timer="12">Cover tightly, reduce heat to the lowest setting and cook 12 minutes. Switch off and rest, covered, for 5 minutes. Fluff with a fork.</step>
+    </steps>
+    <tips>Do not lift the lid while it cooks. A tight lid and low flame give separate, fluffy grains.</tips>
+    <nutrition protein="6" carbs="46" fat="6" />
+  </recipe>
+
+  <!-- Aloo Gobi -->
+  <recipe id="aloo-gobi">
+    <name>Aloo Gobi</name>
+    <emoji>🥔</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>4</baseServings>
+    <calories>226</calories>
+    <tags>dry-sabzi,north-indian,everyday,tiffin</tags>
+    <description>A dry home-style stir-fry of potato and cauliflower in turmeric, cumin and coriander, perfect with roti.</description>
+    <ingredients>
+      <ingredient ref="potato" note="cubed" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="cauliflower" note="cut into florets" amount="400" unit="g" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="3" unit="cloves" optional="false" />
+      <ingredient ref="green-chili" note="slit" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="coriander-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="coriander-leaves" note="chopped" amount="2" unit="tbsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Heat oil in a wide pan. Add cumin seeds and let them splutter.</step>
+      <step order="2" timer="3">Add onion and cook 3 minutes until golden. Add ginger, garlic and green chili and saute for 1 minute.</step>
+      <step order="3" timer="4">Add tomatoes with turmeric, coriander powder, chili powder and salt. Cook 4 minutes until the oil separates.</step>
+      <step order="4">Add the potatoes and cauliflower and mix well so every piece is coated in masala.</step>
+      <step order="5" timer="15">Add 3-4 tbsp water, cover and cook on low heat 15 minutes, stirring occasionally, until the potatoes are fork-tender.</step>
+      <step order="6">Uncover, sprinkle garam masala and coriander, and cook 2 more minutes to dry out any moisture.</step>
+    </steps>
+    <tips>Cut potato and cauliflower into similar-size pieces so that they finish cooking together.</tips>
+    <nutrition protein="6" carbs="28" fat="10" />
+  </recipe>
+
+  <!-- Bhindi Masala -->
+  <recipe id="bhindi-masala">
+    <name>Bhindi Masala</name>
+    <emoji>🫛</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>20</cookTime>
+    <baseServings>3</baseServings>
+    <calories>179</calories>
+    <tags>okra,dry-sabzi,not-slimy,north-indian</tags>
+    <description>Crisp-tender okra stir-fried with onion and tomato and finished with a squeeze of lemon, with no sliminess.</description>
+    <ingredients>
+      <ingredient ref="okra" note="washed, dried and sliced" amount="400" unit="g" optional="false" />
+      <ingredient ref="onion" note="sliced" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="3" unit="cloves" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="coriander-powder" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Wash the okra and dry it completely with a towel BEFORE slicing. Cut into 2 cm pieces.</step>
+      <step order="2" timer="8">Heat 2 tbsp oil in a wide pan. Add okra and fry on medium heat, uncovered, for 8 minutes until it loses its stickiness and browns lightly. Remove.</step>
+      <step order="3">Add the remaining oil and cumin. Add onion and garlic and cook 4 minutes until golden.</step>
+      <step order="4" timer="3">Add tomato, turmeric, coriander powder, chili powder and salt. Cook 3 minutes until soft.</step>
+      <step order="5" timer="3">Return the okra, toss gently, and cook 3 minutes. Finish with lemon juice.</step>
+    </steps>
+    <tips>Cook okra uncovered and add salt late. Moisture and covering the pan are what make it slimy.</tips>
+    <nutrition protein="4" carbs="16" fat="11" />
+  </recipe>
+
+  <!-- Gujarati Kadhi -->
+  <recipe id="gujarati-kadhi">
+    <name>Gujarati Kadhi</name>
+    <emoji>🥣</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>20</cookTime>
+    <baseServings>4</baseServings>
+    <calories>148</calories>
+    <tags>tangy,sweet-sour,comfort,curd-based</tags>
+    <description>A silky yogurt-and-gram-flour soup, gently sweet and tangy, tempered with mustard, cumin and curry leaves.</description>
+    <ingredients>
+      <ingredient ref="curd" amount="300" unit="g" optional="false" />
+      <ingredient ref="besan" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="water" amount="700" unit="ml" optional="false" />
+      <ingredient ref="sugar" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="green-chili" note="slit" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="ghee" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="mustard-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="curry-leaves" amount="8" unit="pcs" optional="false" />
+      <ingredient ref="cloves" amount="3" unit="pcs" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Whisk curd, besan, turmeric and salt with a little water until completely smooth, then whisk in the rest of the water.</step>
+      <step order="2">Pour into a pot, add ginger, green chili and sugar, and bring to a boil on medium heat, stirring constantly.</step>
+      <step order="3" timer="15">Lower the heat and simmer 15 minutes, stirring now and then, until slightly thickened and the raw besan smell is gone.</step>
+      <step order="4">Heat ghee in a small pan. Add mustard seeds, cumin, cloves and curry leaves; once they splutter, pour the tempering over the kadhi.</step>
+      <step order="5">Simmer 1 more minute and serve with rice or khichdi.</step>
+    </steps>
+    <tips>Use slightly sour curd and keep stirring until it boils; this stops the kadhi from splitting.</tips>
+    <nutrition protein="7" carbs="12" fat="8" />
+  </recipe>
+
+  <!-- Tomato Rasam -->
+  <recipe id="tomato-rasam">
+    <name>Tomato Rasam</name>
+    <emoji>🍲</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>20</cookTime>
+    <baseServings>4</baseServings>
+    <calories>91</calories>
+    <tags>south-indian,light,peppery,digestive</tags>
+    <description>Thin, peppery South Indian soup of tomato, tamarind and toor dal, tempered with mustard and curry leaves.</description>
+    <ingredients>
+      <ingredient ref="tomato" note="chopped" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="toor-dal" amount="40" unit="g" optional="false" />
+      <ingredient ref="tamarind" note="pulp" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="black-pepper" note="crushed" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="garlic" note="crushed" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="curry-leaves" amount="10" unit="pcs" optional="false" />
+      <ingredient ref="coriander-leaves" note="chopped" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="mustard-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="asafoetida" amount="1" unit="pinch" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="700" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="15">Boil the toor dal with turmeric in 250 ml water for 15 minutes until soft and mushy; mash it well.</step>
+      <step order="2">Coarsely crush the pepper, 1/2 tsp cumin and the garlic together.</step>
+      <step order="3" timer="8">Boil tomatoes with the tamarind pulp, salt and remaining water in a pot for 8 minutes until the raw smell goes.</step>
+      <step order="4">Add the crushed spice mix and the mashed dal. Simmer on low for 4 minutes. Do not boil hard.</step>
+      <step order="5">Heat oil, add mustard seeds, remaining cumin, asafoetida and curry leaves. Pour over the rasam, add coriander and serve hot.</step>
+    </steps>
+    <tips>Rasam gets better once it froths and just starts to rise; switch off right then to keep the aroma.</tips>
+    <nutrition protein="4" carbs="12" fat="3" />
+  </recipe>
+
+  <!-- Masoor Dal -->
+  <recipe id="masoor-dal">
+    <name>Masoor Dal</name>
+    <emoji>🍲</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>20</cookTime>
+    <baseServings>3</baseServings>
+    <calories>264</calories>
+    <tags>quick-dal,no-soak,red-lentils,protein</tags>
+    <description>Quick-cooking red lentils with garlic tempering. Needs no soaking and is ready in under half an hour.</description>
+    <ingredients>
+      <ingredient ref="masoor-dal" amount="150" unit="g" optional="false" />
+      <ingredient ref="onion" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="green-chili" note="slit" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="600" unit="ml" optional="false" />
+      <ingredient ref="coriander-leaves" note="chopped" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Rinse the dal 2-3 times until the water is nearly clear.</step>
+      <step order="2" timer="15">Boil the dal with turmeric, salt and water. Skim the foam and simmer 15 minutes, until the lentils break down completely.</step>
+      <step order="3">Heat oil in a small pan. Add cumin; when it sizzles, add onion and cook until golden.</step>
+      <step order="4">Add ginger, garlic and green chili, then tomato and chili powder. Cook until the tomato is mushy, about 4 minutes.</step>
+      <step order="5">Pour the tempering into the dal, simmer 2 minutes, then finish with coriander and lemon.</step>
+    </steps>
+    <tips>Add more hot water to adjust thickness; masoor dal thickens quickly as it stands.</tips>
+    <nutrition protein="14" carbs="34" fat="8" />
+  </recipe>
+
+  <!-- Kachumber Salad -->
+  <recipe id="kachumber-salad">
+    <name>Kachumber Salad</name>
+    <emoji>🥗</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>0</cookTime>
+    <baseServings>2</baseServings>
+    <calories>53</calories>
+    <tags>salad,raw,fresh,raita-side</tags>
+    <description>A crunchy Indian salad of cucumber, tomato and onion with lemon and chaat masala. Ready in 10 minutes.</description>
+    <ingredients>
+      <ingredient ref="cucumber" note="diced" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="diced, seeds removed" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="coriander-leaves" note="chopped" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="lemon" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="chaat-masala" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="black-pepper" amount="0.25" unit="tsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Dice the cucumber, tomato and onion into similar 1 cm pieces. Remove the tomato seeds so the salad does not turn watery.</step>
+      <step order="2">Toss them in a bowl with green chili and coriander.</step>
+      <step order="3">Squeeze in the lemon juice, add salt, chaat masala and pepper, and toss. Serve at once.</step>
+    </steps>
+    <tips>Add salt just before serving. Salt draws out water and makes the vegetables soggy if left to stand.</tips>
+    <nutrition protein="2" carbs="9" fat="1" />
+  </recipe>
+
+  <!-- Paneer Kathi Roll -->
+  <recipe id="paneer-kathi-roll">
+    <name>Paneer Kathi Roll</name>
+    <emoji>🌯</emoji>
+    <cuisine>Indian</cuisine>
+    <category>lunch</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>15</cookTime>
+    <baseServings>2</baseServings>
+    <calories>408</calories>
+    <tags>street-food,wrap,tikka-style,handheld</tags>
+    <description>Spiced seared paneer, crunchy onion and peppers rolled in a warm wrap, a Kolkata-style street classic.</description>
+    <ingredients>
+      <ingredient ref="tortilla" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="paneer" note="cubed" amount="150" unit="g" optional="false" />
+      <ingredient ref="onion" note="sliced" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="bell-pepper" note="sliced" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="curd" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="garam-masala" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="chaat-masala" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="true" />
+      <ingredient ref="mint-leaves" note="chopped" amount="2" unit="tbsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="10">Mix paneer with curd, garam masala, chili powder and salt. Marinate for 10 minutes.</step>
+      <step order="2" timer="4">Heat 1 tbsp oil in a pan on high. Sear the paneer 4 minutes, turning, until browned at the edges. Remove.</step>
+      <step order="3" timer="2">Saute the onion and bell pepper in the same pan for 2 minutes; they should stay crunchy.</step>
+      <step order="4">Warm each tortilla in a dry pan, about 30 seconds per side, brushing with a little oil.</step>
+      <step order="5">Fill the tortillas with paneer and vegetables, then sprinkle chaat masala, mint and lemon juice. Roll tightly and wrap the bottom half in foil or paper.</step>
+    </steps>
+    <tips>Pat the paneer dry before searing. Dry cubes brown, wet ones steam.</tips>
+    <nutrition protein="18" carbs="30" fat="24" />
+  </recipe>
+
+  <!-- Baingan Bharta -->
+  <recipe id="baingan-bharta">
+    <name>Baingan Bharta</name>
+    <emoji>🍆</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>vegan</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>30</cookTime>
+    <baseServings>3</baseServings>
+    <calories>191</calories>
+    <tags>smoky,roasted,punjabi,eggplant</tags>
+    <description>Smoky fire-roasted eggplant mashed and cooked with onion, tomato and spices, a Punjabi favorite.</description>
+    <ingredients>
+      <ingredient ref="eggplant" note="large, round" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="finely chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="5" unit="cloves" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="green-chili" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="coriander-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="coriander-leaves" note="chopped" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="green-peas" amount="50" unit="g" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Rub the eggplants with a little oil and prick them all over with a fork.</step>
+      <step order="2" timer="20">Roast them directly over a gas flame (or in a 220 C oven) for about 20 minutes, turning, until the skin is charred and the flesh is completely soft.</step>
+      <step order="3">Cool, peel off the skin and mash the flesh roughly.</step>
+      <step order="4">Heat oil, add cumin, then onion; cook 5 minutes until golden. Add ginger, garlic and green chili for 1 minute.</step>
+      <step order="5" timer="4">Add tomato, turmeric, chili and coriander powder and salt. Cook 4 minutes until the oil separates.</step>
+      <step order="6" timer="5">Add the mashed eggplant (and peas) and cook 5 minutes, stirring. Finish with garam masala and coriander.</step>
+    </steps>
+    <tips>Leave the stem on while roasting so that you can hold it easily and it does not burst.</tips>
+    <nutrition protein="4" carbs="19" fat="11" />
+  </recipe>
+
+  <!-- Matar Paneer -->
+  <recipe id="matar-paneer">
+    <name>Matar Paneer</name>
+    <emoji>🍛</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>4</baseServings>
+    <calories>292</calories>
+    <tags>north-indian,gravy,restaurant-style,peas</tags>
+    <description>Soft paneer and green peas in a smooth, mildly spiced onion-tomato gravy.</description>
+    <ingredients>
+      <ingredient ref="paneer" note="cubed" amount="200" unit="g" optional="false" />
+      <ingredient ref="green-peas" amount="150" unit="g" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="coriander-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="200" unit="ml" optional="false" />
+      <ingredient ref="cream" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="kasuri-methi" amount="1" unit="tsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Blend the onion, tomato, ginger and garlic into a smooth paste.</step>
+      <step order="2">Heat oil, add cumin, then pour in the paste. Add turmeric, coriander powder, chili powder and salt.</step>
+      <step order="3" timer="10">Cook on medium 10 minutes, stirring often, until the oil separates from the masala.</step>
+      <step order="4">Add the peas and 200 ml water; simmer 5 minutes.</step>
+      <step order="5" timer="4">Add the paneer and garam masala and simmer gently 4 minutes. Finish with cream and crushed kasuri methi.</step>
+    </steps>
+    <tips>Soak paneer cubes in hot water for 10 minutes before adding to keep them soft.</tips>
+    <nutrition protein="14" carbs="14" fat="20" />
+  </recipe>
+
+  <!-- Egg Curry -->
+  <recipe id="egg-curry">
+    <name>Egg Curry</name>
+    <emoji>🥚</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>non-veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>3</baseServings>
+    <calories>288</calories>
+    <tags>dhaba-style,protein,rice-side,gravy</tags>
+    <description>Hard-boiled eggs simmered in a robust onion-tomato masala, a weeknight favorite with rice or roti.</description>
+    <ingredients>
+      <ingredient ref="eggs" amount="6" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="finely chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="pureed" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="coriander-powder" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="bay-leaf" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="vegetable-oil" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="250" unit="ml" optional="false" />
+      <ingredient ref="coriander-leaves" note="chopped" amount="2" unit="tbsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="10">Boil the eggs for 10 minutes, cool in cold water and peel. Make 2-3 small slits on each egg.</step>
+      <step order="2">Heat 1 tbsp oil and lightly fry the eggs with a pinch of turmeric and chili until blistered. Set aside.</step>
+      <step order="3">Add remaining oil and bay leaf. Cook onion 6 minutes until deep golden. Add ginger and garlic for 1 minute.</step>
+      <step order="4" timer="6">Add pureed tomato, turmeric, chili, coriander powder and salt. Cook 6 minutes until the oil separates.</step>
+      <step order="5" timer="5">Pour in the water, bring to a boil, add the eggs and simmer 5 minutes. Finish with garam masala and coriander.</step>
+    </steps>
+    <tips>Frying the boiled eggs first gives them a chewy skin that soaks up the gravy.</tips>
+    <nutrition protein="17" carbs="10" fat="20" />
+  </recipe>
+
+  <!-- Home-Style Chicken Curry -->
+  <recipe id="home-style-chicken-curry">
+    <name>Home-Style Chicken Curry</name>
+    <emoji>🍗</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>non-veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>20</prepTime>
+    <cookTime>45</cookTime>
+    <baseServings>4</baseServings>
+    <calories>332</calories>
+    <tags>bone-in,everyday,rich,rice-side</tags>
+    <description>Classic Indian chicken curry with bone-in pieces slow-cooked in a deep golden onion-tomato masala.</description>
+    <ingredients>
+      <ingredient ref="chicken" note="bone-in curry cut" amount="600" unit="g" optional="false" />
+      <ingredient ref="onion" note="finely sliced" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="6" unit="cloves" optional="false" />
+      <ingredient ref="curd" amount="80" unit="g" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="coriander-powder" amount="2" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="bay-leaf" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="cardamom" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="cinnamon" note="stick" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="vegetable-oil" amount="4" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="300" unit="ml" optional="false" />
+      <ingredient ref="coriander-leaves" note="chopped" amount="3" unit="tbsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="15">Marinate the chicken with curd, turmeric, 1/2 tsp chili powder and 1/2 tsp salt for 15 minutes.</step>
+      <step order="2">Heat oil. Add cumin, bay leaf, cardamom and cinnamon; sizzle for 30 seconds.</step>
+      <step order="3" timer="10">Add onion and cook 10 minutes, stirring, until deep golden brown.</step>
+      <step order="4">Add ginger and garlic for 1 minute, then tomato, remaining chili, coriander powder and salt. Cook until oil separates, about 6 minutes.</step>
+      <step order="5" timer="5">Add the chicken and sear on high heat 5 minutes, stirring, until it changes color.</step>
+      <step order="6" timer="25">Add 300 ml hot water, cover and simmer 25 minutes until the chicken is tender. Stir in garam masala and coriander.</step>
+    </steps>
+    <tips>Brown the onions properly. That deep golden color is what gives the curry its flavor and color.</tips>
+    <nutrition protein="30" carbs="8" fat="20" />
+  </recipe>
+
+  <!-- Kerala Fish Curry -->
+  <recipe id="kerala-fish-curry">
+    <name>Kerala Fish Curry</name>
+    <emoji>🐟</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>non-veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>15</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>4</baseServings>
+    <calories>294</calories>
+    <tags>coastal,tangy,coconut,south-indian</tags>
+    <description>A tangy, spicy coastal curry of firm fish in tamarind and coconut milk with curry leaves.</description>
+    <ingredients>
+      <ingredient ref="fish" note="firm steaks" amount="500" unit="g" optional="false" />
+      <ingredient ref="coconut-milk" amount="200" unit="ml" optional="false" />
+      <ingredient ref="tamarind" note="pulp" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="onion" note="thinly sliced" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="ginger" note="julienned" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="sliced" amount="4" unit="cloves" optional="false" />
+      <ingredient ref="green-chili" note="slit" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="curry-leaves" amount="12" unit="pcs" optional="false" />
+      <ingredient ref="mustard-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="2" unit="tsp" optional="false" />
+      <ingredient ref="coriander-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="250" unit="ml" optional="false" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Rub the fish with 1/4 tsp turmeric and a pinch of salt. Mix the chili powder, coriander powder and remaining turmeric with 3 tbsp water into a paste.</step>
+      <step order="2">Heat oil in a clay pot or wide pan. Add mustard seeds and curry leaves until they crackle.</step>
+      <step order="3" timer="4">Add onion, ginger, garlic and green chili. Cook 4 minutes until the onion is soft.</step>
+      <step order="4">Lower the heat and add the spice paste. Cook 1 minute, stirring, so it does not burn.</step>
+      <step order="5" timer="5">Add 250 ml water, tamarind and salt. Boil 5 minutes.</step>
+      <step order="6" timer="8">Slide in the fish, cover and simmer gently 8 minutes. Do not stir; shake the pan instead.</step>
+      <step order="7" timer="3">Pour in the coconut milk and simmer 3 minutes on low without boiling hard. Rest 10 minutes before serving with rice.</step>
+    </steps>
+    <tips>Curry tastes even better after resting for an hour, so make it ahead if you can.</tips>
+    <nutrition protein="26" carbs="7" fat="18" />
+  </recipe>
+
+  <!-- Vegetable Dum Biryani -->
+  <recipe id="vegetable-dum-biryani">
+    <name>Vegetable Dum Biryani</name>
+    <emoji>🍚</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>veg</diet>
+    <difficulty>hard</difficulty>
+    <prepTime>30</prepTime>
+    <cookTime>45</cookTime>
+    <baseServings>4</baseServings>
+    <calories>498</calories>
+    <tags>layered,dum,festive,one-pot,fragrant</tags>
+    <description>Layers of saffron-scented basmati and spiced vegetables sealed and steamed on dum, a showstopper meal.</description>
+    <ingredients>
+      <ingredient ref="basmati-rice" amount="300" unit="g" optional="false" />
+      <ingredient ref="potato" note="quartered" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="carrot" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="cauliflower" note="small florets" amount="150" unit="g" optional="false" />
+      <ingredient ref="green-peas" amount="80" unit="g" optional="false" />
+      <ingredient ref="french-beans" note="chopped" amount="60" unit="g" optional="false" />
+      <ingredient ref="onion" note="thinly sliced" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="curd" note="whisked" amount="150" unit="g" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="6" unit="cloves" optional="false" />
+      <ingredient ref="green-chili" note="slit" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="mint-leaves" note="chopped" amount="4" unit="tbsp" optional="false" />
+      <ingredient ref="coriander-leaves" note="chopped" amount="4" unit="tbsp" optional="false" />
+      <ingredient ref="bay-leaf" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="cardamom" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="cloves" amount="5" unit="pcs" optional="false" />
+      <ingredient ref="cinnamon" note="stick" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="ghee" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="5" unit="tbsp" optional="false" />
+      <ingredient ref="saffron" amount="1" unit="pinch" optional="false" />
+      <ingredient ref="milk" note="warm" amount="50" unit="ml" optional="false" />
+      <ingredient ref="lemon" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="salt" amount="2.5" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="30">Wash the rice until the water runs clear and soak 30 minutes. Soak the saffron in the warm milk.</step>
+      <step order="2" timer="12">Heat oil and deep-fry the sliced onion for about 12 minutes until golden and crisp (birista). Drain and set aside.</step>
+      <step order="3" timer="15">Mix the vegetables with curd, ginger, garlic, green chili, tomato, chili powder, turmeric, garam masala, half the birista, half the mint and coriander, lemon juice and 1 tsp salt. Marinate 15 minutes.</step>
+      <step order="4" timer="6">Boil plenty of water with bay leaf, cardamom, cloves, cinnamon, cumin and 1.5 tsp salt. Cook the drained rice for 6 minutes until 70% done, then drain.</step>
+      <step order="5">Spread the vegetables in a heavy pot. Layer the rice over them, then the rest of the birista, mint and coriander. Pour over the saffron milk and ghee.</step>
+      <step order="6" timer="25">Seal the pot with foil and a tight lid. Cook on high for 3 minutes, then on the lowest heat for 25 minutes (dum). Rest 10 minutes and mix gently from the sides.</step>
+    </steps>
+    <tips>The rice must be only 70% cooked before layering; it finishes cooking in steam.</tips>
+    <nutrition protein="12" carbs="72" fat="18" />
+  </recipe>
+
+  <!-- Chicken Dum Biryani -->
+  <recipe id="chicken-biryani">
+    <name>Chicken Dum Biryani</name>
+    <emoji>🍛</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dinner</category>
+    <diet>non-veg</diet>
+    <difficulty>hard</difficulty>
+    <prepTime>35</prepTime>
+    <cookTime>55</cookTime>
+    <baseServings>4</baseServings>
+    <calories>600</calories>
+    <tags>layered,dum,festive,hyderabadi-style</tags>
+    <description>Marinated chicken layered with par-boiled basmati, saffron and fried onions and sealed to cook in its own steam.</description>
+    <ingredients>
+      <ingredient ref="chicken" note="bone-in pieces" amount="600" unit="g" optional="false" />
+      <ingredient ref="basmati-rice" amount="300" unit="g" optional="false" />
+      <ingredient ref="onion" note="thinly sliced" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="tomato" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="curd" note="whisked" amount="150" unit="g" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="6" unit="cloves" optional="false" />
+      <ingredient ref="green-chili" note="slit" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="mint-leaves" note="chopped" amount="4" unit="tbsp" optional="false" />
+      <ingredient ref="coriander-leaves" note="chopped" amount="4" unit="tbsp" optional="false" />
+      <ingredient ref="bay-leaf" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="cardamom" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="cloves" amount="5" unit="pcs" optional="false" />
+      <ingredient ref="cinnamon" note="stick" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="cumin-seeds" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="garam-masala" amount="1.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="2" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="ghee" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="5" unit="tbsp" optional="false" />
+      <ingredient ref="saffron" amount="1" unit="pinch" optional="false" />
+      <ingredient ref="milk" note="warm" amount="50" unit="ml" optional="false" />
+      <ingredient ref="lemon" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="salt" amount="2.5" unit="tsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="30">Marinate the chicken with curd, ginger, garlic, chili powder, turmeric, garam masala, lemon juice, 1 tsp salt and half the mint and coriander for at least 30 minutes. Soak the washed rice for 30 minutes and the saffron in warm milk.</step>
+      <step order="2" timer="12">Deep-fry the sliced onion for 12 minutes until golden and crisp (birista). Drain and keep half for layering.</step>
+      <step order="3" timer="5">Cook the marinated chicken in a heavy pot with the tomato, green chili and half the fried onion for 5 minutes, then simmer 10 minutes until about 80% done. Leave the gravy thick.</step>
+      <step order="4" timer="6">Boil plenty of water with bay leaf, cardamom, cloves, cinnamon, cumin and 1.5 tsp salt. Cook the soaked rice 6 minutes until 70% done. Drain.</step>
+      <step order="5">Layer the rice over the chicken. Top with remaining birista, mint, coriander, saffron milk and ghee.</step>
+      <step order="6" timer="30">Seal with foil and a tight lid. Cook on high for 3 minutes, then on the lowest heat for 30 minutes. Rest 10 minutes before gently mixing.</step>
+    </steps>
+    <tips>Seal the pot completely; steam escaping from the lid is what makes the rice dry out and the chicken tough.</tips>
+    <nutrition protein="34" carbs="62" fat="24" />
+  </recipe>
+
+  <!-- Veg Manchurian -->
+  <recipe id="veg-manchurian">
+    <name>Veg Manchurian</name>
+    <emoji>🥡</emoji>
+    <cuisine>Indo-Chinese</cuisine>
+    <category>dinner</category>
+    <diet>vegan</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>25</prepTime>
+    <cookTime>20</cookTime>
+    <baseServings>4</baseServings>
+    <calories>258</calories>
+    <tags>indo-chinese,fried,gravy,street-style</tags>
+    <description>Crisp cabbage-and-carrot dumplings tossed in a glossy garlic-soy sauce, the classic Indo-Chinese starter.</description>
+    <ingredients>
+      <ingredient ref="cabbage" note="finely grated" amount="200" unit="g" optional="false" />
+      <ingredient ref="carrot" note="grated" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="spring-onion" note="sliced" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="cornflour" amount="4" unit="tbsp" optional="false" />
+      <ingredient ref="all-purpose-flour" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="5" unit="cloves" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="green-chili" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="soy-sauce" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="tomato-ketchup" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="vinegar" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" note="for deep-frying and sauce" amount="270" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Squeeze all the water out of the grated cabbage. Mix with carrot, half the spring onions, 3 tbsp cornflour, all the flour, pepper and 1/2 tsp salt into a firm dough.</step>
+      <step order="2">Shape into walnut-size balls. Heat oil in a kadai on medium-high.</step>
+      <step order="3" timer="4">Fry the balls in batches for 4 minutes until deep golden. Drain on paper towels.</step>
+      <step order="4">Keep 1 tbsp oil in the pan. Saute garlic, ginger and green chili for 30 seconds, then the white spring onion.</step>
+      <step order="5">Add soy sauce, ketchup, vinegar and 150 ml water. Mix the last 1 tbsp cornflour with 3 tbsp cold water and stir it in.</step>
+      <step order="6" timer="2">Simmer 2 minutes until glossy. Add the fried balls, toss for 30 seconds, and garnish with the green spring onion. Serve at once.</step>
+    </steps>
+    <tips>Do not leave the balls in the sauce; they turn soft in minutes. Toss just before serving.</tips>
+    <nutrition protein="5" carbs="28" fat="14" />
+  </recipe>
+
+  <!-- Tortilla Pizza -->
+  <recipe id="tortilla-pizza">
+    <name>Tortilla Pizza</name>
+    <emoji>🍕</emoji>
+    <cuisine>Italian</cuisine>
+    <category>dinner</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>12</cookTime>
+    <baseServings>2</baseServings>
+    <calories>392</calories>
+    <tags>quick,oven,thin-crust,kids-friendly</tags>
+    <description>A crisp thin-crust pizza made on a tortilla with tomato sauce, melting mozzarella and veggies.</description>
+    <ingredients>
+      <ingredient ref="tortilla" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="tomato-puree" amount="4" unit="tbsp" optional="false" />
+      <ingredient ref="mozzarella" note="grated" amount="100" unit="g" optional="false" />
+      <ingredient ref="bell-pepper" note="thinly sliced" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="thinly sliced" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="sweet-corn" amount="40" unit="g" optional="false" />
+      <ingredient ref="oregano" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="chili-flakes" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="olive-oil" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="salt" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="1" unit="cloves" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Preheat the oven to 220 C. Mix the tomato puree with garlic, oregano, salt and 1/2 tsp olive oil.</step>
+      <step order="2" timer="4">Brush the tortillas with oil and bake on a tray for 4 minutes to pre-crisp the base.</step>
+      <step order="3">Spread the sauce thinly, scatter mozzarella and top with bell pepper, onion and corn.</step>
+      <step order="4" timer="8">Bake 8 minutes until the cheese bubbles and the edges brown. Sprinkle chili flakes and extra oregano.</step>
+    </steps>
+    <tips>Pre-baking the tortilla is what stops it from getting soggy under the sauce. No oven? Cook it covered on a hot tawa for 6-7 minutes.</tips>
+    <nutrition protein="17" carbs="36" fat="20" />
+  </recipe>
+
+  <!-- White Sauce Pasta -->
+  <recipe id="white-sauce-pasta">
+    <name>White Sauce Pasta</name>
+    <emoji>🍝</emoji>
+    <cuisine>Italian</cuisine>
+    <category>dinner</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>20</cookTime>
+    <baseServings>2</baseServings>
+    <calories>518</calories>
+    <tags>bechamel,creamy,comfort,cheesy</tags>
+    <description>Penne in a velvety homemade white sauce with garlic, cheese and oregano.</description>
+    <ingredients>
+      <ingredient ref="pasta" amount="150" unit="g" optional="false" />
+      <ingredient ref="butter" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="all-purpose-flour" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="milk" amount="400" unit="ml" optional="false" />
+      <ingredient ref="cheddar-cheese" note="grated" amount="40" unit="g" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="2" unit="cloves" optional="false" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="oregano" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="chili-flakes" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="sweet-corn" amount="50" unit="g" optional="true" />
+      <ingredient ref="mushroom" note="sliced" amount="60" unit="g" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="9">Boil the pasta in well-salted water for 9 minutes until al dente. Reserve 1/2 cup pasta water and drain.</step>
+      <step order="2">Melt the butter on low heat. Add garlic for 20 seconds, then the flour and stir for 1 minute without browning.</step>
+      <step order="3">Pour in the milk a little at a time, whisking constantly so no lumps form.</step>
+      <step order="4" timer="5">Simmer 5 minutes, stirring, until the sauce coats the back of a spoon. Stir in cheese, pepper, oregano and salt.</step>
+      <step order="5">Add the pasta (and corn or mushrooms), toss, and loosen with pasta water if needed. Finish with chili flakes.</step>
+    </steps>
+    <tips>Add the milk slowly and keep whisking; a lump-free roux is the secret of a smooth white sauce.</tips>
+    <nutrition protein="18" carbs="62" fat="22" />
+  </recipe>
+
+  <!-- Classic Tomato Soup -->
+  <recipe id="classic-tomato-soup">
+    <name>Classic Tomato Soup</name>
+    <emoji>🍅</emoji>
+    <cuisine>Continental</cuisine>
+    <category>lunch</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>20</cookTime>
+    <baseServings>3</baseServings>
+    <calories>121</calories>
+    <tags>comforting,soup,light,winter</tags>
+    <description>Smooth, gently sweet tomato soup with garlic and a touch of butter. Serve with toasted bread.</description>
+    <ingredients>
+      <ingredient ref="tomato" note="roughly chopped" amount="6" unit="pcs" optional="false" />
+      <ingredient ref="onion" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="crushed" amount="3" unit="cloves" optional="false" />
+      <ingredient ref="carrot" note="chopped" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="butter" amount="1" unit="tbsp" optional="false" />
+      <ingredient ref="black-pepper" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="sugar" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="water" amount="500" unit="ml" optional="false" />
+      <ingredient ref="cream" amount="2" unit="tbsp" optional="true" />
+      <ingredient ref="bread" note="cubed for croutons" amount="2" unit="pcs" optional="true" />
+      <ingredient ref="parsley" note="chopped" amount="1" unit="tbsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Melt the butter in a pot. Saute the onion and garlic for 3 minutes until soft.</step>
+      <step order="2">Add the tomatoes, carrot and water. Cover and simmer for 15 minutes until everything is very soft.</step>
+      <step order="3">Cool slightly and blend until smooth. Strain for a finer texture if you like.</step>
+      <step order="4" timer="3">Return to the pot, add salt, pepper and sugar and simmer 3 minutes.</step>
+      <step order="5">Serve topped with cream, croutons and parsley.</step>
+    </steps>
+    <tips>A pinch of sugar balances the tomato acidity. Add it a little at a time and taste.</tips>
+    <nutrition protein="3" carbs="16" fat="5" />
+  </recipe>
+
+  <!-- Aloo Tikki -->
+  <recipe id="aloo-tikki">
+    <name>Aloo Tikki</name>
+    <emoji>🥔</emoji>
+    <cuisine>Indian</cuisine>
+    <category>snack</category>
+    <diet>vegan</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>25</prepTime>
+    <cookTime>15</cookTime>
+    <baseServings>4</baseServings>
+    <calories>217</calories>
+    <tags>street-food,chaat,crispy,potato</tags>
+    <description>Golden, crisp-edged spiced potato patties shallow-fried until crunchy, great on their own or as chaat.</description>
+    <ingredients>
+      <ingredient ref="potato" note="boiled and grated" amount="4" unit="pcs" optional="false" />
+      <ingredient ref="cornflour" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="ginger" note="grated" amount="1" unit="inch" optional="false" />
+      <ingredient ref="green-chili" note="finely chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="coriander-leaves" note="finely chopped" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="chaat-masala" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="cumin-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" amount="4" unit="tbsp" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="15">Boil the potatoes in their skins for 15 minutes. Cool completely, peel and grate.</step>
+      <step order="2">Mix the potato with cornflour, ginger, green chili, coriander, chaat masala, chili powder, cumin and salt. Do not knead hard.</step>
+      <step order="3">Divide into 8 portions and shape into flat 1.5 cm patties.</step>
+      <step order="4" timer="8">Heat oil in a flat pan on medium. Shallow-fry the patties 3-4 minutes per side until deeply golden and crisp.</step>
+      <step order="5">Serve hot with mint chutney, tamarind chutney or whisked curd.</step>
+    </steps>
+    <tips>Use cold, dry boiled potatoes. Fresh hot potatoes are wet and the tikkis will fall apart.</tips>
+    <nutrition protein="4" carbs="30" fat="9" />
+  </recipe>
+
+  <!-- Onion Pakora -->
+  <recipe id="onion-pakora">
+    <name>Onion Pakora</name>
+    <emoji>🧅</emoji>
+    <cuisine>Indian</cuisine>
+    <category>snack</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>15</cookTime>
+    <baseServings>4</baseServings>
+    <calories>213</calories>
+    <tags>monsoon,fried,tea-time,crispy</tags>
+    <description>Crunchy gram-flour onion fritters with ajwain and green chili, the best friend of chai on a rainy day.</description>
+    <ingredients>
+      <ingredient ref="onion" note="thinly sliced" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="besan" amount="120" unit="g" optional="false" />
+      <ingredient ref="rice-flour" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="green-chili" note="chopped" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="coriander-leaves" note="chopped" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="ajwain" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="red-chili-powder" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="turmeric" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="vegetable-oil" note="for deep-frying" amount="400" unit="ml" optional="false" />
+      <ingredient ref="water" amount="45" unit="ml" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1" timer="10">Toss the sliced onion with salt and let it rest for 10 minutes so it releases water.</step>
+      <step order="2">Add besan, rice flour, green chili, coriander, ajwain, chili powder and turmeric. Mix; add only a tablespoon of water at a time to bind (the batter should be thick and cling to the onions).</step>
+      <step order="3">Heat oil on medium-high to about 175 C. A drop of batter should rise steadily.</step>
+      <step order="4" timer="4">Drop in small rough clusters and fry in batches for 4 minutes, turning, until golden and crisp. Drain on paper towels and serve hot.</step>
+    </steps>
+    <tips>Rice flour is the secret to the crunch. Do not overcrowd the pan or the pakoras turn oily.</tips>
+    <nutrition protein="6" carbs="18" fat="13" />
+  </recipe>
+
+  <!-- Hummus with Veggie Sticks -->
+  <recipe id="hummus-with-veggies">
+    <name>Hummus with Veggie Sticks</name>
+    <emoji>🫘</emoji>
+    <cuisine>Middle Eastern</cuisine>
+    <category>snack</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>0</cookTime>
+    <baseServings>4</baseServings>
+    <calories>243</calories>
+    <tags>dip,healthy,no-cook,high-protein</tags>
+    <description>Creamy chickpea-and-tahini dip with lemon and garlic, served with crunchy carrot and cucumber sticks.</description>
+    <ingredients>
+      <ingredient ref="chickpeas" note="cooked or canned, drained" amount="240" unit="g" optional="false" />
+      <ingredient ref="tahini" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="lemon" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="garlic" note="minced" amount="2" unit="cloves" optional="false" />
+      <ingredient ref="olive-oil" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="cumin-powder" amount="0.5" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="0.75" unit="tsp" optional="false" />
+      <ingredient ref="water" note="ice cold" amount="60" unit="ml" optional="false" />
+      <ingredient ref="carrot" note="cut into sticks" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="cucumber" note="cut into sticks" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="red-chili-powder" amount="0.25" unit="tsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Blend the tahini, lemon juice and garlic for 1 minute until pale and whipped.</step>
+      <step order="2">Add the chickpeas, cumin, salt and half the oil. Blend 2 minutes, adding the ice-cold water a spoon at a time, until silky.</step>
+      <step order="3">Cut the carrot and cucumber into sticks.</step>
+      <step order="4">Spoon the hummus into a bowl, swirl the top, drizzle with remaining oil and dust with chili powder. Serve with the veggie sticks.</step>
+    </steps>
+    <tips>Ice-cold water makes the hummus lighter and creamier. No tahini? Peanut butter works in a pinch.</tips>
+    <nutrition protein="7" carbs="20" fat="15" />
+  </recipe>
+
+  <!-- Fruit Chaat -->
+  <recipe id="fruit-chaat">
+    <name>Fruit Chaat</name>
+    <emoji>🍎</emoji>
+    <cuisine>Indian</cuisine>
+    <category>snack</category>
+    <diet>vegan</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>0</cookTime>
+    <baseServings>2</baseServings>
+    <calories>169</calories>
+    <tags>fresh,no-cook,tangy,healthy</tags>
+    <description>Mixed fruit tossed in lemon, chaat masala and black pepper for a sweet, tangy and salty snack.</description>
+    <ingredients>
+      <ingredient ref="apple" note="diced" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="banana" note="sliced" amount="1" unit="pcs" optional="false" />
+      <ingredient ref="pomegranate" note="seeds only" amount="0.5" unit="pcs" optional="false" />
+      <ingredient ref="mango" note="diced" amount="1" unit="pcs" optional="true" />
+      <ingredient ref="lemon" amount="0.5" unit="pcs" optional="false" />
+      <ingredient ref="chaat-masala" amount="1" unit="tsp" optional="false" />
+      <ingredient ref="black-pepper" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="mint-leaves" note="chopped" amount="1" unit="tbsp" optional="true" />
+      <ingredient ref="salt" amount="1" unit="pinch" optional="false" />
+    </ingredients>
+    <steps>
+      <step order="1">Dice the apple and mango, slice the banana and take out the pomegranate seeds.</step>
+      <step order="2">Toss the fruit with the lemon juice straight away so that the apple and banana do not brown.</step>
+      <step order="3">Add chaat masala, pepper and a pinch of salt, toss gently, and garnish with mint. Serve within 15 minutes.</step>
+    </steps>
+    <tips>Add the banana last so it stays firm.</tips>
+    <nutrition protein="2" carbs="38" fat="1" />
+  </recipe>
+
+  <!-- Banana Milkshake -->
+  <recipe id="banana-milkshake">
+    <name>Banana Milkshake</name>
+    <emoji>🥤</emoji>
+    <cuisine>Quick Snack</cuisine>
+    <category>snack</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>0</cookTime>
+    <baseServings>2</baseServings>
+    <calories>230</calories>
+    <tags>drink,no-cook,kids-friendly,energy</tags>
+    <description>Thick, creamy banana shake with chilled milk, a drizzle of honey and a hint of cinnamon.</description>
+    <ingredients>
+      <ingredient ref="banana" note="ripe" amount="2" unit="pcs" optional="false" />
+      <ingredient ref="milk" note="chilled" amount="400" unit="ml" optional="false" />
+      <ingredient ref="honey" amount="2" unit="tsp" optional="true" />
+      <ingredient ref="almonds" amount="6" unit="pcs" optional="true" />
+      <ingredient ref="cinnamon" note="ground" amount="0.25" unit="tsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Peel the bananas and break them into the blender. Add cold milk and honey.</step>
+      <step order="2">Blend 1 minute until completely smooth.</step>
+      <step order="3">Pour into glasses and top with crushed almonds and a sprinkle of cinnamon.</step>
+    </steps>
+    <tips>Freeze the bananas beforehand for a thick, ice-cream-like shake.</tips>
+    <nutrition protein="8" carbs="36" fat="6" />
+  </recipe>
+
+  <!-- Rice Kheer -->
+  <recipe id="kheer">
+    <name>Rice Kheer</name>
+    <emoji>🍮</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dessert</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>45</cookTime>
+    <baseServings>4</baseServings>
+    <calories>274</calories>
+    <tags>festive,pudding,milk-based,cardamom</tags>
+    <description>Creamy rice pudding slow-cooked in whole milk with cardamom, almonds and raisins.</description>
+    <ingredients>
+      <ingredient ref="milk" amount="1000" unit="ml" optional="false" />
+      <ingredient ref="basmati-rice" amount="50" unit="g" optional="false" />
+      <ingredient ref="sugar" amount="50" unit="g" optional="false" />
+      <ingredient ref="cardamom" note="crushed" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="almonds" note="sliced" amount="10" unit="pcs" optional="false" />
+      <ingredient ref="raisins" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="saffron" amount="1" unit="pinch" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Wash the rice and soak it for 20 minutes. Drain.</step>
+      <step order="2">Bring the milk to a boil in a heavy-bottomed pot, stirring so it does not catch.</step>
+      <step order="3" timer="35">Add the rice, lower the heat and simmer 35 minutes, stirring often, until the rice is very soft and the milk has reduced and thickened.</step>
+      <step order="4">Stir in the sugar, cardamom, saffron, raisins and half the almonds. Simmer 5 more minutes.</step>
+      <step order="5">Serve warm or chilled, topped with the remaining almonds.</step>
+    </steps>
+    <tips>Kheer thickens a lot as it cools. Stop cooking when it is still slightly runny.</tips>
+    <nutrition protein="8" carbs="38" fat="10" />
+  </recipe>
+
+  <!-- Besan Ladoo -->
+  <recipe id="besan-ladoo">
+    <name>Besan Ladoo</name>
+    <emoji>🍡</emoji>
+    <cuisine>Indian</cuisine>
+    <category>dessert</category>
+    <diet>veg</diet>
+    <difficulty>medium</difficulty>
+    <prepTime>10</prepTime>
+    <cookTime>25</cookTime>
+    <baseServings>6</baseServings>
+    <calories>326</calories>
+    <tags>festive,diwali,gram-flour,ghee</tags>
+    <description>Melt-in-the-mouth sweet balls of slow-roasted gram flour, ghee, sugar and cardamom.</description>
+    <ingredients>
+      <ingredient ref="besan" amount="200" unit="g" optional="false" />
+      <ingredient ref="ghee" amount="100" unit="g" optional="false" />
+      <ingredient ref="sugar" note="powdered" amount="100" unit="g" optional="false" />
+      <ingredient ref="cardamom" note="powdered" amount="3" unit="pcs" optional="false" />
+      <ingredient ref="almonds" note="chopped" amount="10" unit="pcs" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Heat the ghee in a heavy pan on low heat and add the besan.</step>
+      <step order="2" timer="20">Roast on low heat for 20 minutes, stirring constantly, until the besan turns golden and smells nutty.</step>
+      <step order="3">Switch off the heat and let the mixture cool for 10 minutes until warm to touch.</step>
+      <step order="4">Mix in the powdered sugar, cardamom and almonds.</step>
+      <step order="5">Shape into 12 ladoos while the mixture is still warm.</step>
+    </steps>
+    <tips>Roast on low heat only. High heat gives a raw, bitter taste. Add the sugar after cooling or it will melt and make it sticky.</tips>
+    <nutrition protein="7" carbs="34" fat="18" />
+  </recipe>
+
+  <!-- Chocolate Mug Cake -->
+  <recipe id="chocolate-mug-cake">
+    <name>Chocolate Mug Cake</name>
+    <emoji>🍫</emoji>
+    <cuisine>Continental</cuisine>
+    <category>dessert</category>
+    <diet>veg</diet>
+    <difficulty>easy</difficulty>
+    <prepTime>5</prepTime>
+    <cookTime>2</cookTime>
+    <baseServings>1</baseServings>
+    <calories>408</calories>
+    <tags>microwave,single-serve,quick,chocolate</tags>
+    <description>A warm, fudgy single-serve chocolate cake made in a mug in 90 seconds in the microwave.</description>
+    <ingredients>
+      <ingredient ref="all-purpose-flour" amount="4" unit="tbsp" optional="false" />
+      <ingredient ref="cocoa-powder" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="sugar" amount="3" unit="tbsp" optional="false" />
+      <ingredient ref="baking-powder" amount="0.25" unit="tsp" optional="false" />
+      <ingredient ref="salt" amount="1" unit="pinch" optional="false" />
+      <ingredient ref="milk" amount="60" unit="ml" optional="false" />
+      <ingredient ref="vegetable-oil" amount="2" unit="tbsp" optional="false" />
+      <ingredient ref="vanilla-essence" amount="0.25" unit="tsp" optional="true" />
+    </ingredients>
+    <steps>
+      <step order="1">Mix the flour, cocoa, sugar, baking powder and salt in a large microwave-safe mug.</step>
+      <step order="2">Add the milk, oil and vanilla and stir until smooth, scraping the bottom corners.</step>
+      <step order="3">Microwave on high for 70 to 90 seconds, until the top looks set but the middle is still slightly soft. Microwaves differ, so start with 70 seconds.</step>
+      <step order="4">Let it stand for 1 minute, then eat straight from the mug.</step>
+    </steps>
+    <tips>Use a big mug; the cake rises well above the rim as it cooks. Do not overcook it or it turns rubbery.</tips>
+    <nutrition protein="5" carbs="52" fat="20" />
+  </recipe>
+</recipes>

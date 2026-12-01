@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PantryPal — What's in My Fridge?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top Desktop Navigation -->
+  <header class="top-nav">
+    <div class="nav-inner">
+      <button type="button" class="brand" data-nav="discover" aria-label="PantryPal Home">
+        <span class="brand-icon" aria-hidden="true">🥗</span>
+        <span class="brand-text">PantryPal</span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <button type="button" class="nav-link active" data-nav="discover">Discover</button>
+        <button type="button" class="nav-link" data-nav="pantry">Pantry</button>
+        <button type="button" class="nav-link" data-nav="planner">Meal Plan</button>
+        <button type="button" class="nav-link" data-nav="shopping">Shopping List <span id="nav-shop-badge" class="nav-badge" hidden>0</span></button>
+        <button type="button" class="nav-link" data-nav="favorites">Favorites</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="app-main">
+    <!-- ==================== VIEW 1: DISCOVER ==================== -->
+    <section id="view-discover" class="view-section active" aria-labelledby="hero-heading">
+      <aside id="howto-banner" class="howto-banner" aria-label="How PantryPal works">
+        <ol class="howto-steps">
+          <li><span class="howto-num">1</span><div><strong>Add your ingredients</strong><small>Type or tap what is in your fridge</small></div></li>
+          <li><span class="howto-num">2</span><div><strong>Pick a recipe</strong><small>Sorted by what you can cook right now</small></div></li>
+          <li><span class="howto-num">3</span><div><strong>See what you need</strong><small>Full ingredient list, quantities and steps</small></div></li>
+        </ol>
+        <button type="button" class="btn-text" id="howto-dismiss">Got it ✕</button>
+      </aside>
+
+      <div class="hero-card">
+        <div class="hero-top">
+          <div>
+            <span class="hero-eyebrow">Smart Kitchen Matcher</span>
+            <h1 id="hero-heading">What's in your kitchen?</h1>
+            <p class="hero-sub">Add ingredients from your fridge and discover recipes ranked by what you already have.</p>
+          </div>
+          <button type="button" class="btn btn-saffron surprise-btn" id="surprise-me-btn">
+            <span class="dice-icon" aria-hidden="true">🎲</span> Surprise Me
+          </button>
+        </div>
+
+        <div class="search-box-wrap">
+          <label for="ingredient-search-input" class="sr-only">Search and add ingredients</label>
+          <input
+            type="text"
+            id="ingredient-search-input"
+            class="search-input"
+            placeholder="Add an ingredient, e.g. paneer"
+            autocomplete="off"
+          />
+          <div id="ingredient-autocomplete" class="autocomplete-dropdown" role="listbox" aria-label="Ingredient suggestions"></div>
+        </div>
+
+        <div class="preset-row" aria-label="Quick-start fridge presets">
+          <span class="preset-label">Try a preset:</span>
+          <button type="button" class="preset-btn" data-preset="breakfast">🍳 Breakfast Basics</button>
+          <button type="button" class="preset-btn" data-preset="indian">🍛 Indian Essentials</button>
+          <button type="button" class="preset-btn" data-preset="pasta">🍝 Pasta Night</button>
+          <button type="button" class="preset-btn" data-preset="stirfry">🥢 Stir-Fry Ready</button>
+          <button type="button" class="preset-btn" data-preset="nonveg">🍗 Chicken Dinner</button>
+          <button type="button" class="preset-btn" data-preset="sweet">🍮 Sweet Tooth</button>
+        </div>
+
+        <div class="selected-chips-row">
+          <div id="selected-ingredients-chips" class="chips-wrap"></div>
+          <div class="chips-controls">
+            <label class="pantry-toggle">
+              <input type="checkbox" id="use-pantry-checkbox" checked />
+              <span>Include Pantry (<strong id="pantry-include-count">0</strong>)</span>
+            </label>
+            <button type="button" class="btn-text" id="clear-kitchen-btn">Clear fridge</button>
+          </div>
+        </div>
+
+        <div class="picker-wrap">
+          <div id="picker-category-tabs" class="picker-tabs" role="tablist" aria-label="Ingredient categories"></div>
+          <div id="picker-ingredient-grid" class="picker-grid"></div>
+        </div>
+      </div>
+
+      <!-- Filters & Sort -->
+      <section class="filters-bar" aria-label="Recipe filters and sorting">
+        <div class="filters-row">
+          <div class="filter-field">
+            <label for="filter-diet">Diet</label>
+            <select id="filter-diet">
+              <option value="all">All Diets</option>
+              <option value="veg">Vegetarian</option>
+              <option value="vegan">Vegan</option>
+              <option value="jain-friendly">Jain-Friendly</option>
+              <option value="non-veg">Non-Veg</option>
+            </select>
+          </div>
+
+          <div class="filter-field filter-advanced">
+            <label for="filter-cuisine">Cuisine</label>
+            <select id="filter-cuisine">
+              <option value="all">All Cuisines</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="filter-category">Meal</label>
+            <select id="filter-category">
+              <option value="all">All Meals</option>
+              <option value="breakfast">Breakfast</option>
+              <option value="lunch">Lunch</option>
+              <option value="dinner">Dinner</option>
+              <option value="snack">Quick Snack</option>
+              <option value="dessert">Dessert</option>
+            </select>
+          </div>
+
+          <div class="filter-field filter-advanced">
+            <label for="filter-difficulty">Difficulty</label>
+            <select id="filter-difficulty">
+              <option value="all">Any</option>
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+
+          <div class="filter-field slider-field filter-advanced">
+            <label for="filter-max-time">Max Time: <strong id="filter-max-time-val">Any</strong></label>
+            <input type="range" id="filter-max-time" min="10" max="120" step="10" value="120" />
+          </div>
+
+          <div class="filter-field slider-field filter-advanced">
+            <label for="filter-max-cal">Max Cal: <strong id="filter-max-cal-val">Any</strong></label>
+            <input type="range" id="filter-max-cal" min="150" max="800" step="50" value="800" />
+          </div>
+
+          <div class="filter-field">
+            <label for="sort-select">Sort By</label>
+            <select id="sort-select">
+              <option value="best-match">Best Match</option>
+              <option value="quickest">Quickest</option>
+              <option value="fewest-missing">Fewest Missing</option>
+              <option value="lowest-calories">Lowest Calories</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="button" class="btn-text filters-toggle" id="toggle-filters-btn" aria-expanded="false">⚙️ More filters</button>
+        <div id="active-filter-chips" class="active-filter-chips"></div>
+      </section>
+
+      <div id="match-tabs" class="match-tabs" role="tablist" aria-label="Show recipes by how ready you are to cook them"></div>
+      <p id="results-hint" class="results-hint" hidden></p>
+
+      <!-- Results Header & Grid -->
+      <div class="results-header">
+        <div>
+          <h2>Matching Recipes</h2>
+          <span id="results-count" class="results-count">0 recipes</span>
+        </div>
+        <div class="recipe-name-search-wrap">
+          <label for="recipe-text-search" class="sr-only">Search recipes by dish name or ingredient</label>
+          <input type="search" id="recipe-text-search" class="recipe-text-search" placeholder="Search dish or ingredient (e.g. biryani, paneer)..." />
+        </div>
+      </div>
+      <div id="recipe-results-grid" class="recipe-grid"></div>
+    </section>
+
+    <!-- ==================== VIEW 2: PANTRY ==================== -->
+    <section id="view-pantry" class="view-section" aria-labelledby="pantry-heading">
+      <div class="section-header">
+        <div>
+          <h1 id="pantry-heading">My Regular Pantry</h1>
+          <p class="section-sub">Save ingredients you always keep stocked so you never have to re-enter them.</p>
+        </div>
+        <div class="section-actions">
+          <span id="pantry-saved-count" class="badge-count">0 staples saved</span>
+          <button type="button" class="btn btn-outline" id="clear-pantry-btn">Clear Pantry</button>
+        </div>
+      </div>
+      <div id="pantry-ingredient-grid" class="pantry-grid"></div>
+    </section>
+
+    <!-- ==================== VIEW 3: MEAL PLANNER ==================== -->
+    <section id="view-planner" class="view-section" aria-labelledby="planner-heading">
+      <div class="section-header">
+        <div>
+          <h1 id="planner-heading">Weekly Meal Planner</h1>
+          <p class="section-sub">Plan your week and generate a combined shopping list in one click.</p>
+        </div>
+        <div class="section-actions">
+          <button type="button" class="btn btn-primary" id="generate-weekly-list-btn">🛒 Generate Shopping List</button>
+          <button type="button" class="btn btn-outline" id="clear-meal-plan-btn">Clear Week</button>
+        </div>
+      </div>
+      <div id="meal-planner-grid" class="planner-grid"></div>
+    </section>
+
+    <!-- ==================== VIEW 4: SHOPPING LIST ==================== -->
+    <section id="view-shopping" class="view-section" aria-labelledby="shopping-heading">
+      <div class="section-header">
+        <div>
+          <h1 id="shopping-heading">Shopping List</h1>
+          <p class="section-sub">Grouped by aisle category. Tick items off as you shop.</p>
+        </div>
+        <div class="section-actions">
+          <button type="button" class="btn btn-outline" id="copy-shopping-btn">📋 Copy List</button>
+          <button type="button" class="btn btn-outline" id="download-xml-btn">⬇️ Download XML</button>
+          <button type="button" class="btn btn-secondary" id="clear-bought-btn">Clear Bought</button>
+        </div>
+      </div>
+      <div id="shopping-list-container" class="shopping-container"></div>
+    </section>
+
+    <!-- ==================== VIEW 5: FAVORITES & RECENT ==================== -->
+    <section id="view-favorites" class="view-section" aria-labelledby="favorites-heading">
+      <div class="section-header">
+        <div>
+          <h1 id="favorites-heading">Saved Favorites</h1>
+          <p class="section-sub">Your go-to recipes and recently viewed dishes.</p>
+        </div>
+      </div>
+      <div id="favorites-grid" class="recipe-grid"></div>
+
+      <div class="results-header recent-header">
+        <h2>Recently Viewed</h2>
+      </div>
+      <div id="recently-viewed-grid" class="recipe-grid"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>PantryPal — Pure HTML, CSS, Vanilla JS &amp; XML. Press <kbd>V</kbd> or <button type="button" class="btn-text" id="open-validator-btn">Validate XML</button> to inspect data integrity.</p>
+  </footer>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="Mobile Navigation">
+    <button type="button" class="bnav-btn active" data-nav="discover"><span>🔍</span><small>Discover</small></button>
+    <button type="button" class="bnav-btn" data-nav="pantry"><span>🫙</span><small>Pantry</small></button>
+    <button type="button" class="bnav-btn" data-nav="planner"><span>📅</span><small>Planner</small></button>
+    <button type="button" class="bnav-btn" data-nav="shopping"><span>🛒</span><small>Shop</small></button>
+    <button type="button" class="bnav-btn" data-nav="favorites"><span>♥</span><small>Saved</small></button>
+  </nav>
+
+  <!-- Recipe Detail Modal -->
+  <div id="recipe-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-recipe-title" aria-hidden="true">
+    <div class="modal-sheet" id="recipe-modal-body"></div>
+  </div>
+
+  <!-- Meal Planner Picker Modal -->
+  <div id="planner-picker-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="planner-picker-title" aria-hidden="true">
+    <div class="modal-sheet modal-compact">
+      <div class="modal-compact-header">
+        <h3 id="planner-picker-title">Choose a Recipe</h3>
+        <button type="button" class="modal-close-inline" id="close-planner-picker" aria-label="Close">✕</button>
+      </div>
+      <input type="search" id="planner-picker-search" class="planner-picker-search" placeholder="Search recipes..." />
+      <div id="planner-picker-list" class="planner-picker-list"></div>
+    </div>
+  </div>
+
+  <!-- XML Data Validator Modal -->
+  <div id="validator-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="validator-title" aria-hidden="true">
+    <div class="modal-sheet modal-compact">
+      <div class="modal-compact-header">
+        <h3 id="validator-title">XML Data Integrity Validator</h3>
+        <button type="button" class="modal-close-inline" id="close-validator-modal" aria-label="Close">✕</button>
+      </div>
+      <div id="validator-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Cooking Mode Overlay -->
+  <div id="cooking-mode-overlay" class="cooking-overlay" role="dialog" aria-modal="true" aria-label="Cooking Mode" aria-hidden="true">
+    <div class="cooking-topbar">
+      <div>
+        <span class="cooking-badge">👨‍🍳 Cooking Mode</span>
+        <h2 id="cooking-recipe-title">Recipe</h2>
+      </div>
+      <button type="button" class="btn btn-outline" id="cooking-exit-btn">Exit (Esc)</button>
+    </div>
+
+    <div class="cooking-progress-track">
+      <div id="cooking-progress-bar" class="cooking-progress-fill"></div>
+    </div>
+
+    <div class="cooking-stage">
+      <span id="cooking-step-counter" class="cooking-counter">Step 1 of 5</span>
+      <p id="cooking-step-text" class="cooking-step-text"></p>
+
+      <div id="cooking-timer-box" class="cooking-timer-box">
+        <span id="cooking-timer-display" class="cooking-timer-display">05:00</span>
+        <div class="cooking-timer-actions">
+          <button type="button" class="btn btn-saffron" id="cooking-timer-toggle">▶ Start Timer</button>
+          <button type="button" class="btn btn-outline" id="cooking-timer-reset">↺ Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cooking-controls">
+      <button type="button" class="btn btn-outline btn-lg" id="cooking-prev-btn">← Back</button>
+      <span class="cooking-hint">Use ← / → arrow keys</span>
+      <button type="button" class="btn btn-primary btn-lg" id="cooking-next-btn">Next →</button>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts (ordered for file:// compatibility without bundler) -->
+  <script src="js/fallback-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/xmlLoader.js"></script>
+  <script src="js/matcher.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
